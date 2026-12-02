@@ -18,7 +18,7 @@
       "tp_price": 8735.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1212HKG1?t=UO17970837001797091200000125TPEHKG_20082ca527497305be564079ec7d2e4d_7255&search_date=30112026&expected_price_uuid=01a22aa0-6785-8030-a53e-4c633d1283e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2888",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5935.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -40,7 +40,7 @@
       "tp_price": 6564.0,
       "tp_airline": "澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE0612MFM10121?t=NX17965878001796594700000115TPEMFM17968896001796895300000095MFMTPE_fbb58b719575c402a6f9766073c288eb_16249&search_date=28112026&expected_price_uuid=01a222a8-08e8-8040-a252-f001e2c233ff&static_fare_key=TY%7CP0%7CH0%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=HUZTMf0KA9bWdGRg_jaAAQ&expected_price_source=share&expected_price_currency=twd&expected_price=6564",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6564.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -71,7 +71,7 @@
       "tp_price": 8701.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0912HKG1?t=UO17968509001796858700000130TPEHKG_69bfcdd696f1f62d0bc10ddf9113a7da_5918&search_date=01122026&expected_price_uuid=01a22fe0-62de-8030-a341-ef5d103f719d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2369",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5901.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -92,7 +92,7 @@
       "tp_price": 8761.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1012HKG1?t=UO17969244001796931900000125TPEHKG_19dcc272f28bda96aeec6cea8e2d1a84_6101&search_date=30112026&expected_price_uuid=01a22ae3-955b-8031-6b6b-251caa7f1d44&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2429",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5961.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -113,7 +113,7 @@
       "tp_price": 7952.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1012HKG1?t=UO17969244001796931900000125TPEHKG_19dcc272f28bda96aeec6cea8e2d1a84_6101&search_date=30112026&expected_price_uuid=01a22ae3-955b-8031-6b6b-251caa7f1d44&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2429",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5152.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -134,7 +134,7 @@
       "tp_price": 7992.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1112HKG1?t=HB17970321001797039900000130TPEHKG_d73d169861774a45241e555ef88f3b37_5910&search_date=01122026&expected_price_uuid=01a233aa-83c5-8031-6528-0545fa51ebea&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2349",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5072.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -152,11 +152,11 @@
       }
     },
     "HKG:2026-12-11_2026-12-16": {
-      "tp_price": 8412.0,
+      "tp_price": 8411.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1112HKG1?t=HB17970321001797039900000130TPEHKG_d73d169861774a45241e555ef88f3b37_5910&search_date=01122026&expected_price_uuid=01a233aa-83c5-8031-6528-0545fa51ebea&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2349",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5492.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5491.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -176,7 +176,7 @@
       "tp_price": 8411.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1212HKG1?t=UO17970837001797091200000125TPEHKG_20082ca527497305be564079ec7d2e4d_7255&search_date=30112026&expected_price_uuid=01a22aa0-6785-8030-a53e-4c633d1283e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2888",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5611.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -194,11 +194,11 @@
       }
     },
     "HKG:2026-12-12_2026-12-16": {
-      "tp_price": 8831.0,
+      "tp_price": 8830.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1212HKG1?t=UO17970837001797091200000125TPEHKG_20082ca527497305be564079ec7d2e4d_7255&search_date=30112026&expected_price_uuid=01a22aa0-6785-8030-a53e-4c633d1283e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2888",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6031.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6030.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -215,11 +215,11 @@
       }
     },
     "HKG:2026-12-15_2026-12-16": {
-      "tp_price": 8435.0,
+      "tp_price": 8434.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1512HKG1?t=HB17973345001797342000000125TPEHKG_6671835d247c172cb6bff13af21d05f4_5930&search_date=01122026&expected_price_uuid=01a22f15-a1a8-8031-2a22-e435b5b43bad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2372",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5515.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5514.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -239,7 +239,7 @@
       "tp_price": 9159.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1512HKG1?t=HB17973345001797342000000125TPEHKG_6671835d247c172cb6bff13af21d05f4_5930&search_date=01122026&expected_price_uuid=01a22f15-a1a8-8031-2a22-e435b5b43bad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2372",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6239.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -260,7 +260,7 @@
       "tp_price": 8724.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1512HKG1?t=HB17973345001797342000000125TPEHKG_6671835d247c172cb6bff13af21d05f4_5930&search_date=01122026&expected_price_uuid=01a22f15-a1a8-8031-2a22-e435b5b43bad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2372",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5804.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -291,11 +291,11 @@
     "HKG:2026-12-29_2026-12-30": {},
     "HKG:2026-12-31_2027-01-05": {},
     "HKG:2027-01-01_2027-01-05": {
-      "tp_price": 9550.0,
+      "tp_price": 9549.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4168",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6750.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4167",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6749.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -312,11 +312,11 @@
       }
     },
     "HKG:2027-01-02_2027-01-05": {
-      "tp_price": 9626.0,
+      "tp_price": 9625.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4244",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6826.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4243",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6825.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -333,11 +333,11 @@
       }
     },
     "HKG:2027-01-02_2027-01-07": {
-      "tp_price": 9621.0,
+      "tp_price": 9620.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4244",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6821.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4243",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6820.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -354,11 +354,11 @@
       }
     },
     "HKG:2027-01-03_2027-01-05": {
-      "tp_price": 9338.0,
+      "tp_price": 9337.0,
       "tp_airline": "國泰航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5356",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7938.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5355",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7937.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -375,11 +375,11 @@
       }
     },
     "HKG:2027-01-03_2027-01-07": {
-      "tp_price": 9333.0,
+      "tp_price": 9332.0,
       "tp_airline": "國泰航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5356",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7933.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5355",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7932.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -396,11 +396,11 @@
       }
     },
     "HKG:2027-01-03_2027-01-08": {
-      "tp_price": 9891.0,
+      "tp_price": 9890.0,
       "tp_airline": "國泰航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5356",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8491.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5355",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8490.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -433,7 +433,7 @@
       "tp_price": 8812.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1812HKG1?t=UO17976054001797612900000125TPEHKG_fc357e8195eee4271d7707630e46e713_5341&search_date=26112026&expected_price_uuid=01a219b3-3ccb-8031-62e2-99cd4b227429&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2145",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6012.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -454,7 +454,7 @@
       "tp_price": 8377.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1812HKG1?t=UO17976054001797612900000125TPEHKG_fc357e8195eee4271d7707630e46e713_5341&search_date=26112026&expected_price_uuid=01a219b3-3ccb-8031-62e2-99cd4b227429&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2145",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5577.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -472,11 +472,11 @@
       }
     },
     "HKG:2026-12-18_2026-12-21": {
-      "tp_price": 8669.0,
+      "tp_price": 8668.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1812HKG1?t=UO17976054001797612900000125TPEHKG_fc357e8195eee4271d7707630e46e713_5341&search_date=26112026&expected_price_uuid=01a219b3-3ccb-8031-62e2-99cd4b227429&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2145",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5869.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5868.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -493,11 +493,11 @@
       }
     },
     "HKG:2026-12-18_2026-12-22": {
-      "tp_price": 8705.0,
+      "tp_price": 8704.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1812HKG1?t=UO17976054001797612900000125TPEHKG_fc357e8195eee4271d7707630e46e713_5341&search_date=26112026&expected_price_uuid=01a219b3-3ccb-8031-62e2-99cd4b227429&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2145",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5905.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5904.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -517,7 +517,7 @@
       "tp_price": 9770.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1812HKG1?t=UO17976054001797612900000125TPEHKG_fc357e8195eee4271d7707630e46e713_5341&search_date=26112026&expected_price_uuid=01a219b3-3ccb-8031-62e2-99cd4b227429&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2145",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6970.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -538,7 +538,7 @@
       "tp_price": 8495.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1912HKG1?t=UO17976885001797696000000125TPEHKG_8a0177e928ece04f3b2d15023ebef661_5602&search_date=28112026&expected_price_uuid=01a222e4-1299-8031-64cc-63e4e6f98042&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2263",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5695.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -556,11 +556,11 @@
       }
     },
     "HKG:2026-12-19_2026-12-21": {
-      "tp_price": 8787.0,
+      "tp_price": 8786.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1912HKG1?t=UO17976885001797696000000125TPEHKG_8a0177e928ece04f3b2d15023ebef661_5602&search_date=28112026&expected_price_uuid=01a222e4-1299-8031-64cc-63e4e6f98042&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2263",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5987.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5986.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -577,11 +577,11 @@
       }
     },
     "HKG:2026-12-19_2026-12-22": {
-      "tp_price": 8823.0,
+      "tp_price": 8822.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1912HKG1?t=UO17976885001797696000000125TPEHKG_8a0177e928ece04f3b2d15023ebef661_5602&search_date=28112026&expected_price_uuid=01a222e4-1299-8031-64cc-63e4e6f98042&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2263",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6023.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6022.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -598,11 +598,11 @@
       }
     },
     "HKG:2026-12-19_2026-12-23": {
-      "tp_price": 9331.0,
+      "tp_price": 9330.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1912HKG23121?t=UO17976918001797699300000125TPEHKG17980512001798057500000105HKGTPE_07307d8eb75fa2ca7c245826cdf4e783_16451&search_date=02122026&expected_price_uuid=01a2372c-3db3-8040-21f3-283773e4523d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Km8_Pnt2BheH_5okjMGKEg&expected_price_source=share&expected_price_currency=twd&expected_price=6531",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6531.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1912HKG23121?t=UO17976918001797699300000125TPEHKG17980512001798057500000105HKGTPE_07307d8eb75fa2ca7c245826cdf4e783_16451&search_date=02122026&expected_price_uuid=01a2372c-3db3-8040-21f3-283773e4523d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Km8_Pnt2BheH_5okjMGKEg&expected_price_source=share&expected_price_currency=twd&expected_price=6530",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6530.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -622,7 +622,7 @@
       "tp_price": 8583.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE0812HKG1?t=UO17967414001796748900000125TPEHKG_367f48414bb8782fdc9e413364b5d00b_7095&search_date=01122026&expected_price_uuid=01a22f7b-4496-8030-e601-d21e703962c0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2838",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5663.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -650,7 +650,7 @@
       "tp_price": 7530.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0501HKG09011?t=UO17991573001799164800000125TPEHKG17995068001799513100000105HKGTPE_4893e7cdc3919afcb02f538ee3eaaf00_11873&search_date=30112026&expected_price_uuid=01a22afb-6bf7-8040-27b1-fd53c546d382&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hrY6AcigiEy85gjHMDPjlQ&expected_price_source=share&expected_price_currency=twd&expected_price=4730",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4730.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -673,7 +673,7 @@
       "tp_price": 8764.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_7104&search_date=30112026&expected_price_uuid=01a22aee-36d4-8031-2fba-7af158241c8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2829",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5964.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -691,74 +691,74 @@
       }
     },
     "HKG:2027-01-06_2027-01-07": {
-      "tp_price": 7239.0,
+      "tp_price": 7269.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992470001799254500000125TPEHKG_8ea960c7da8814c48cbc9b2772eed57c_4668&search_date=30112026&expected_price_uuid=01a22ccc-d623-8030-630c-978ac3926f78&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1862",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4439.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992701001799277900000130TPEHKG_ba10605d9799ce802c8d9c2ca1b56d73_4763&search_date=02122026&expected_price_uuid=01a2385e-0dda-8031-6a6e-68eff175df12&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1892",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4469.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
-        "flight_no": "UO 113／UO 114",
-        "depart_time": "14:50",
-        "arrive_time": "16:55",
+        "flight_no": "UO 117／UO 114",
+        "depart_time": "21:15",
+        "arrive_time": "23:25",
         "return_depart_time": "15:00",
         "origin_airport": "TPE",
         "destination_airport": "HKG",
-        "duration_to": 125,
+        "duration_to": 130,
         "duration_back": 105,
         "split": true,
         "airline_code": "UO"
       }
     },
     "HKG:2027-01-06_2027-01-08": {
-      "tp_price": 7797.0,
+      "tp_price": 7827.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992470001799254500000125TPEHKG_8ea960c7da8814c48cbc9b2772eed57c_4668&search_date=30112026&expected_price_uuid=01a22ccc-d623-8030-630c-978ac3926f78&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1862",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4997.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992701001799277900000130TPEHKG_ba10605d9799ce802c8d9c2ca1b56d73_4763&search_date=02122026&expected_price_uuid=01a2385e-0dda-8031-6a6e-68eff175df12&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1892",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5027.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
-        "flight_no": "UO 113／UO 110",
-        "depart_time": "14:50",
-        "arrive_time": "16:55",
+        "flight_no": "UO 117／UO 110",
+        "depart_time": "21:15",
+        "arrive_time": "23:25",
         "return_depart_time": "11:25",
         "origin_airport": "TPE",
         "destination_airport": "HKG",
-        "duration_to": 125,
+        "duration_to": 130,
         "duration_back": 105,
         "split": true,
         "airline_code": "UO"
       }
     },
     "HKG:2027-01-06_2027-01-09": {
-      "tp_price": 7260.0,
+      "tp_price": 7290.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992470001799254500000125TPEHKG_8ea960c7da8814c48cbc9b2772eed57c_4668&search_date=30112026&expected_price_uuid=01a22ccc-d623-8030-630c-978ac3926f78&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1862",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4460.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992701001799277900000130TPEHKG_ba10605d9799ce802c8d9c2ca1b56d73_4763&search_date=02122026&expected_price_uuid=01a2385e-0dda-8031-6a6e-68eff175df12&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1892",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4490.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
-        "flight_no": "UO 113／UO 116",
-        "depart_time": "14:50",
-        "arrive_time": "16:55",
+        "flight_no": "UO 117／UO 116",
+        "depart_time": "21:15",
+        "arrive_time": "23:25",
         "return_depart_time": "18:40",
         "origin_airport": "TPE",
         "destination_airport": "HKG",
-        "duration_to": 125,
+        "duration_to": 130,
         "duration_back": 105,
         "split": true,
         "airline_code": "UO"
       }
     },
     "HKG:2027-01-06_2027-01-10": {
-      "tp_price": 7140.0,
+      "tp_price": 7139.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0601HKG10011?t=UO17992470001799254500000125TPEHKG17995830001799589300000105HKGTPE_59e736aa39a5b6a357420fe8d3e9dc3f_10932&search_date=02122026&expected_price_uuid=01a2372b-83d6-8040-afb9-7d4c9ee6987f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y1cCMnxCDv4pTVc9INCVFg&expected_price_source=share&expected_price_currency=twd&expected_price=4340",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4340.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0601HKG10011?t=UO17992470001799254500000125TPEHKG17995830001799589300000105HKGTPE_59e736aa39a5b6a357420fe8d3e9dc3f_10932&search_date=02122026&expected_price_uuid=01a2372b-83d6-8040-afb9-7d4c9ee6987f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y1cCMnxCDv4pTVc9INCVFg&expected_price_source=share&expected_price_currency=twd&expected_price=4339",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4339.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -778,11 +778,11 @@
     "TYO:2027-01-06_2027-01-10": {},
     "TYO:2027-01-06_2027-01-11": {},
     "HKG:2026-12-25_2026-12-26": {
-      "tp_price": 9912.0,
+      "tp_price": 9911.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2512HKG1?t=UO17982102001798217700000125TPEHKG_9c7a2b3f2375f268cfafe301d5a7d9ae_6903&search_date=30112026&expected_price_uuid=01a22ee2-a5e3-8030-21d1-78dfd5effb1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2753",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7112.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7111.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -802,11 +802,11 @@
     "HKG:2026-12-29_2027-01-02": {},
     "HKG:2026-12-31_2027-01-02": {},
     "HKG:2027-01-01_2027-01-02": {
-      "tp_price": 9795.0,
+      "tp_price": 9793.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4168",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6995.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4167",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6993.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -827,7 +827,7 @@
       "tp_price": 10599.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2412HKG27121?t=UO17981238001798131300000125TPEHKG17983836001798389900000105HKGTPE_463444eea9dcc13fd61427ce12676902_19524&search_date=26112026&expected_price_uuid=01a216c4-7157-8040-6e77-25e9e4b31d82&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U0XZSuocYMwmdS5g6_gyJw&expected_price_source=share&expected_price_currency=twd&expected_price=7799",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7799.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -849,7 +849,7 @@
       "tp_price": 7811.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0701HKG1?t=UO17993301001799337600000125TPEHKG_7b46e52d02cee858cb54dd1322069ec2_4698&search_date=26112026&expected_price_uuid=01a2165f-bd90-8030-2da2-24f70aeea99b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1876",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5011.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -870,7 +870,7 @@
       "tp_price": 7274.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0701HKG1?t=UO17993301001799337600000125TPEHKG_7b46e52d02cee858cb54dd1322069ec2_4698&search_date=26112026&expected_price_uuid=01a2165f-bd90-8030-2da2-24f70aeea99b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1876",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4474.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -888,11 +888,11 @@
       }
     },
     "HKG:2027-01-07_2027-01-10": {
-      "tp_price": 7253.0,
+      "tp_price": 7252.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0701HKG10011?t=UO17993301001799337600000125TPEHKG17995830001799589300000105HKGTPE_e901763b7dea4f6ef145368ce4768e49_11205&search_date=02122026&expected_price_uuid=01a23635-bbe1-8040-a2c5-71eb70139eb4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ISJE-fJ28TEM18QniD8EhA&expected_price_source=share&expected_price_currency=twd&expected_price=4453",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4453.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0701HKG10011?t=UO17993301001799337600000125TPEHKG17995830001799589300000105HKGTPE_e901763b7dea4f6ef145368ce4768e49_11205&search_date=02122026&expected_price_uuid=01a23635-bbe1-8040-a2c5-71eb70139eb4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ISJE-fJ28TEM18QniD8EhA&expected_price_source=share&expected_price_currency=twd&expected_price=4452",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4452.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -913,7 +913,7 @@
       "tp_price": 8216.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0912HKG1?t=UO17968509001796858700000130TPEHKG_69bfcdd696f1f62d0bc10ddf9113a7da_5918&search_date=01122026&expected_price_uuid=01a22fe0-62de-8030-a341-ef5d103f719d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2369",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5416.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -934,7 +934,7 @@
       "tp_price": 8276.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1012HKG1?t=UO17969244001796931900000125TPEHKG_19dcc272f28bda96aeec6cea8e2d1a84_6101&search_date=30112026&expected_price_uuid=01a22ae3-955b-8031-6b6b-251caa7f1d44&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2429",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5476.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -955,7 +955,7 @@
       "tp_price": 8316.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1112HKG1?t=HB17970321001797039900000130TPEHKG_d73d169861774a45241e555ef88f3b37_5910&search_date=01122026&expected_price_uuid=01a233aa-83c5-8031-6528-0545fa51ebea&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2349",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5396.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -978,7 +978,7 @@
       "tp_price": 7630.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0801HKG1?t=UO17994198001799427300000125TPEHKG_a1b45f6b0a840b56f18f7648b54bf9e3_5598&search_date=30112026&expected_price_uuid=01a22a09-9f2c-8031-2d1b-749b16f10c65&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2232",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4830.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -997,11 +997,11 @@
     },
     "HKG:2027-01-08_2027-01-10": {},
     "HKG:2026-12-25_2026-12-27": {
-      "tp_price": 11054.0,
+      "tp_price": 11053.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2512HKG1?t=UO17982102001798217700000125TPEHKG_9c7a2b3f2375f268cfafe301d5a7d9ae_6903&search_date=30112026&expected_price_uuid=01a22ee2-a5e3-8030-21d1-78dfd5effb1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2753",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8254.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8253.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1028,7 +1028,7 @@
       "tp_price": 9085.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1212HKG1?t=UO17970837001797091200000125TPEHKG_20082ca527497305be564079ec7d2e4d_7255&search_date=30112026&expected_price_uuid=01a22aa0-6785-8030-a53e-4c633d1283e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2888",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6285.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1049,7 +1049,7 @@
       "tp_price": 8689.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1512HKG1?t=HB17973345001797342000000125TPEHKG_6671835d247c172cb6bff13af21d05f4_5930&search_date=01122026&expected_price_uuid=01a22f15-a1a8-8031-2a22-e435b5b43bad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2372",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5769.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -1071,11 +1071,11 @@
     "TYO:2026-12-15_2026-12-16": {},
     "TYO:2027-01-02_2027-01-06": {},
     "HKG:2026-12-05_2026-12-08": {
-      "tp_price": 8876.0,
+      "tp_price": 8875.0,
       "tp_airline": "香港快運／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3265",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5956.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3264",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5955.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1096,11 +1096,11 @@
     "TYO:2026-12-27_2027-01-02": {},
     "HKG:2026-12-29_2027-01-03": {},
     "HKG:2027-01-01_2027-01-03": {
-      "tp_price": 10427.0,
+      "tp_price": 10426.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4168",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7627.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4167",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7626.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1117,11 +1117,11 @@
       }
     },
     "HKG:2027-01-02_2027-01-03": {
-      "tp_price": 10503.0,
+      "tp_price": 10502.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4244",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7703.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4243",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7702.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1144,7 +1144,7 @@
       "tp_price": 6699.0,
       "tp_airline": "澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE0501MFM09011?t=NX17991846001799191500000115TPEMFM17994816001799487300000095MFMTPE_3b0d433e340944dd0430746aa8a2bf81_16582&search_date=28112026&expected_price_uuid=01a222d9-ae88-8040-ab0f-fed0805ac684&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pRmsYOUf1TS8rMLyHWwpKw&expected_price_source=share&expected_price_currency=twd&expected_price=6699",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6699.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -1167,7 +1167,7 @@
       "tp_price": 8211.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_7104&search_date=30112026&expected_price_uuid=01a22aee-36d4-8031-2fba-7af158241c8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2829",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5411.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1189,7 +1189,7 @@
       "tp_price": 8206.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_7104&search_date=30112026&expected_price_uuid=01a22aee-36d4-8031-2fba-7af158241c8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2829",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5406.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1210,7 +1210,7 @@
       "tp_price": 8227.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_7104&search_date=30112026&expected_price_uuid=01a22aee-36d4-8031-2fba-7af158241c8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2829",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5427.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1231,11 +1231,11 @@
     "TYO:2026-12-19_2026-12-23": {},
     "HKG_MFM:2026-12-03_2026-12-06": {},
     "HKG_MFM:2026-12-05_2026-12-06": {
-      "tp_price": 9002.0,
+      "tp_price": 9001.0,
       "tp_airline": "香港快運／澳門航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3265",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7602.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3264",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7601.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1270,7 +1270,7 @@
       "tp_price": 10352.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1912HKG1?t=UO17976885001797696000000125TPEHKG_8a0177e928ece04f3b2d15023ebef661_5602&search_date=28112026&expected_price_uuid=01a222e4-1299-8031-64cc-63e4e6f98042&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2263",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7552.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1293,11 +1293,11 @@
     "HKG:2027-01-07_2027-01-12": {},
     "HKG:2027-01-08_2027-01-12": {},
     "HKG:2026-12-26_2026-12-27": {
-      "tp_price": 11548.0,
+      "tp_price": 11547.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2612HKG1?t=UO17982966001798304100000125TPEHKG_92d29a5e78b65a31a03e27cdbc1df635_8102&search_date=27112026&expected_price_uuid=01a21c7d-8fb3-8030-a33e-a148ed3bc152&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=3247",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8748.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8747.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1317,11 +1317,11 @@
     "HKG_MFM:2026-12-26_2026-12-27": {},
     "HKG_MFM:2026-12-26_2026-12-28": {},
     "HKG:2026-12-20_2026-12-23": {
-      "tp_price": 10156.0,
+      "tp_price": 10154.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE2012HKG23121?t=UO17977749001797782400000125TPEHKG17980380001798044300000105HKGTPE_bfb69b77760e116e1ef5379b44c1fb8c_18528&search_date=02122026&expected_price_uuid=01a2372b-87a4-8040-26e3-8497f012bce3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qQjECl4nRXLnK7EJJLhXSg&expected_price_source=share&expected_price_currency=twd&expected_price=7356",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7356.0,
+      "tp_url": "https://www.aviasales.com/search/TPE2012HKG23121?t=UO17977749001797782400000125TPEHKG17980380001798044300000105HKGTPE_bfb69b77760e116e1ef5379b44c1fb8c_18528&search_date=02122026&expected_price_uuid=01a2372b-87a4-8040-26e3-8497f012bce3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qQjECl4nRXLnK7EJJLhXSg&expected_price_source=share&expected_price_currency=twd&expected_price=7354",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7354.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1341,7 +1341,7 @@
       "tp_price": 10846.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2012HKG1?t=HB17977665001797774000000125TPEHKG_2e2207f36d2cb8354cce0870f12a4226_6644&search_date=02122026&expected_price_uuid=01a236ed-c584-8031-2a27-ab511713d212&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2637",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7926.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -1363,7 +1363,7 @@
       "tp_price": 6596.0,
       "tp_airline": "澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE0701MFM11011?t=NX17993571001799364300000120TPEMFM17996688001799674800000100MFMTPE_da8317147059482cce3773cde2bf0142_16327&search_date=28112026&expected_price_uuid=01a222da-7029-8040-6360-c3d7fb3e5a49&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=6VZlNp6Tf6u7C-YtNfYuuw&expected_price_source=share&expected_price_currency=twd&expected_price=6596",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6596.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -1390,7 +1390,27 @@
     "MFM_HKG:2027-01-12_2027-01-16": {},
     "MFM_HKG:2027-01-12_2027-01-17": {},
     "HKG:2026-12-03_2026-12-06": {},
-    "HKG:2026-12-05_2026-12-06": {},
+    "HKG:2026-12-05_2026-12-06": {
+      "tp_price": 10186.0,
+      "tp_airline": "香港快運／大灣區航空",
+      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3264",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7266.0,
+      "tp_bag_fee": 2920.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "UO 115／HB 704",
+        "depart_time": "17:40",
+        "arrive_time": "19:45",
+        "return_depart_time": "19:00",
+        "origin_airport": "TPE",
+        "destination_airport": "HKG",
+        "duration_to": 125,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "UO"
+      }
+    },
     "MFM_HKG:2026-12-03_2026-12-06": {},
     "MFM:2026-12-13_2026-12-15": {},
     "MFM:2026-12-13_2026-12-16": {},
@@ -1404,7 +1424,7 @@
       "tp_price": 6430.0,
       "tp_airline": "澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1212MFM16121?t=NX17971110001797117900000115TPEMFM17974224001797428400000100MFMTPE_de3568361150329bb6dcfa8215146221_15916&search_date=28112026&expected_price_uuid=01a222a5-8866-8040-2f5e-674be4f18f50&static_fare_key=TY%7CP0%7CH0%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=IBjkUC5LEAJjR7vLkuW71g&expected_price_source=share&expected_price_currency=twd&expected_price=6430",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6430.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -1427,7 +1447,7 @@
       "tp_price": 7243.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1301HKG17011?t=UO17998749001799882700000130TPEHKG18001878001800194100000105HKGTPE_2eaf9dac70e341b6e7a8f15a324ecec5_10999&search_date=28112026&expected_price_uuid=01a222d0-e139-8040-2389-dc715154eede&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BgfQcNn8049hGAdAj2PiPw&expected_price_source=share&expected_price_currency=twd&expected_price=4443",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4443.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1454,11 +1474,11 @@
     "HKG_MFM:2026-12-04_2026-12-06": {},
     "HKG:2026-12-06_2026-12-07": {},
     "HKG:2026-12-06_2026-12-08": {
-      "tp_price": 8371.0,
+      "tp_price": 8370.0,
       "tp_airline": "大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0612HKG1?t=HB17966001001796607900000130TPEHKG_c26bff1025bc4dd62428e5fe346b0ffc_6652&search_date=02122026&expected_price_uuid=01a2369e-f90d-8031-689b-77b57c2e00f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2640",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5331.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0612HKG1?t=HB17966001001796607900000130TPEHKG_c26bff1025bc4dd62428e5fe346b0ffc_6652&search_date=02122026&expected_price_uuid=01a2369e-f90d-8031-689b-77b57c2e00f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2639",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5330.0,
       "tp_bag_fee": 3040.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1479,7 +1499,7 @@
       "tp_price": 7445.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1401HKG17011?t=UO17999349001799942400000125TPEHKG18001878001800194100000105HKGTPE_bd2b7a2187c29c94d5029aa1b1836276_11577&search_date=29112026&expected_price_uuid=01a228bd-d81c-8040-6c96-e64ede112e4e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ISJE-fJ28TEM18QniD8EhA&expected_price_source=share&expected_price_currency=twd&expected_price=4645",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4645.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1555,11 +1575,11 @@
     "MFM_HKG:2027-01-05_2027-01-10": {},
     "HKG:2026-12-30_2027-01-04": {},
     "HKG:2027-01-01_2027-01-04": {
-      "tp_price": 9871.0,
+      "tp_price": 9870.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4168",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7071.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988150001798822500000125TPEHKG_1d817a9e052ee372da7d465cbb406476_10498&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-298b-1c61ae6e2182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=4167",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7070.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1576,11 +1596,11 @@
       }
     },
     "HKG:2027-01-02_2027-01-04": {
-      "tp_price": 9947.0,
+      "tp_price": 9946.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4244",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7147.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0201HKG1?t=UO17988981001798905600000125TPEHKG_22549c4f8d4c87ac9e7148a6d5983250_10688&search_date=02122026&expected_price_uuid=01a2378c-fe70-8031-6f29-261d4a2c1ddf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=4243",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7146.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1597,11 +1617,11 @@
       }
     },
     "HKG:2027-01-03_2027-01-04": {
-      "tp_price": 9659.0,
+      "tp_price": 9658.0,
       "tp_airline": "國泰航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5356",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8259.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5355",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8258.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1621,11 +1641,11 @@
     "MFM_HKG:2027-01-02_2027-01-04": {},
     "MFM_HKG:2027-01-03_2027-01-04": {},
     "HKG:2026-12-20_2026-12-21": {
-      "tp_price": 9281.0,
+      "tp_price": 9280.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2012HKG1?t=HB17977665001797774000000125TPEHKG_2e2207f36d2cb8354cce0870f12a4226_6644&search_date=02122026&expected_price_uuid=01a236ed-c584-8031-2a27-ab511713d212&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2637",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6361.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6360.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1642,11 +1662,11 @@
       }
     },
     "HKG:2026-12-20_2026-12-22": {
-      "tp_price": 9317.0,
+      "tp_price": 9316.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2012HKG1?t=HB17977665001797774000000125TPEHKG_2e2207f36d2cb8354cce0870f12a4226_6644&search_date=02122026&expected_price_uuid=01a236ed-c584-8031-2a27-ab511713d212&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2637",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6397.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6396.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1675,7 +1695,7 @@
       "tp_price": 8713.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE2512HKG1?t=UO17982102001798217700000125TPEHKG_9c7a2b3f2375f268cfafe301d5a7d9ae_6903&search_date=30112026&expected_price_uuid=01a22ee2-a5e3-8030-21d1-78dfd5effb1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2753",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7313.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -1694,11 +1714,11 @@
     },
     "HKG:2027-01-10_2027-01-14": {},
     "HKG:2026-12-09_2026-12-13": {
-      "tp_price": 8938.0,
+      "tp_price": 8937.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE0912HKG1?t=UO17968509001796858700000130TPEHKG_69bfcdd696f1f62d0bc10ddf9113a7da_5918&search_date=01122026&expected_price_uuid=01a22fe0-62de-8030-a341-ef5d103f719d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2369",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6018.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6017.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1717,11 +1737,11 @@
     "MFM:2027-01-16_2027-01-21": {},
     "MFM_HKG:2027-01-16_2027-01-18": {},
     "HKG:2026-12-20_2026-12-25": {
-      "tp_price": 10007.0,
+      "tp_price": 10006.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2012HKG1?t=HB17977665001797774000000125TPEHKG_2e2207f36d2cb8354cce0870f12a4226_6644&search_date=02122026&expected_price_uuid=01a236ed-c584-8031-2a27-ab511713d212&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2637",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7087.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7086.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1742,7 +1762,7 @@
       "tp_price": 10226.0,
       "tp_airline": "大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE2212HKG24121?t=HB17979810001797988200000120TPEHKG17981454001798151700000105HKGTPE_d726e629faa13fa920044bac755746f5_18048&search_date=30112026&expected_price_uuid=01a22abd-eea0-8040-61fc-f5bf801bb684&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=QB_QQ96hd0EjVYJYdB6G4w&expected_price_source=share&expected_price_currency=twd&expected_price=7186",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7186.0,
       "tp_bag_fee": 3040.0,
       "tp_bag_estimated": false,
@@ -1767,11 +1787,11 @@
     "HKG:2026-12-23_2026-12-26": {},
     "HKG:2026-12-23_2026-12-27": {},
     "HKG:2026-12-24_2026-12-25": {
-      "tp_price": 10361.0,
+      "tp_price": 10360.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2412HKG1?t=UO17981238001798131300000125TPEHKG_92ef4296b19395db0974ffd89ed616a1_7775&search_date=01122026&expected_price_uuid=01a22fbd-bf38-8031-688f-6636a4e889c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=3111",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7561.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7560.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1788,11 +1808,11 @@
       }
     },
     "HKG:2026-12-24_2026-12-26": {
-      "tp_price": 10270.0,
+      "tp_price": 10269.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2412HKG1?t=UO17981238001798131300000125TPEHKG_92ef4296b19395db0974ffd89ed616a1_7775&search_date=01122026&expected_price_uuid=01a22fbd-bf38-8031-688f-6636a4e889c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=3111",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7470.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7469.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1818,7 +1838,7 @@
       "tp_price": 9071.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE2412HKG1?t=UO17981238001798131300000125TPEHKG_92ef4296b19395db0974ffd89ed616a1_7775&search_date=01122026&expected_price_uuid=01a22fbd-bf38-8031-688f-6636a4e889c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=3111",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7671.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -1849,11 +1869,11 @@
     "MFM_HKG:2026-12-19_2026-12-23": {},
     "MFM_HKG:2026-12-19_2026-12-24": {},
     "HKG:2026-12-05_2026-12-10": {
-      "tp_price": 8639.0,
+      "tp_price": 8638.0,
       "tp_airline": "香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3265",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5839.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0512HKG1?t=UO17964924001796499900000125TPEHKG_584f45741300bf8255b96e212a25be03_8227&search_date=02122026&expected_price_uuid=01a2369e-3ed8-8030-a5f4-7e37bdf02139&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=3264",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5838.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1870,11 +1890,11 @@
       }
     },
     "HKG:2026-12-06_2026-12-10": {
-      "tp_price": 8134.0,
+      "tp_price": 8133.0,
       "tp_airline": "大灣區航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0612HKG1?t=HB17966001001796607900000130TPEHKG_c26bff1025bc4dd62428e5fe346b0ffc_6652&search_date=02122026&expected_price_uuid=01a2369e-f90d-8031-689b-77b57c2e00f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2640",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5214.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0612HKG1?t=HB17966001001796607900000130TPEHKG_c26bff1025bc4dd62428e5fe346b0ffc_6652&search_date=02122026&expected_price_uuid=01a2369e-f90d-8031-689b-77b57c2e00f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2639",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5213.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1894,7 +1914,7 @@
       "tp_price": 8212.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0812HKG1?t=UO17967414001796748900000125TPEHKG_367f48414bb8782fdc9e413364b5d00b_7095&search_date=01122026&expected_price_uuid=01a22f7b-4496-8030-e601-d21e703962c0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2838",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5412.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1915,7 +1935,7 @@
       "tp_price": 7743.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0912HKG1?t=UO17968509001796858700000130TPEHKG_69bfcdd696f1f62d0bc10ddf9113a7da_5918&search_date=01122026&expected_price_uuid=01a22fe0-62de-8030-a341-ef5d103f719d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2369",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4943.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -1936,11 +1956,11 @@
     "MFM:2027-01-04_2027-01-08": {},
     "MFM:2027-01-05_2027-01-08": {},
     "HKG_MFM:2027-01-03_2027-01-08": {
-      "tp_price": 8749.0,
+      "tp_price": 8747.0,
       "tp_airline": "國泰航空／澳門航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5356",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8749.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0301HKG1?t=CX17989644001798972200000130TPEHKG_d10b9ecc1fe6e8f2d9102fdf044de16f_13489&search_date=02122026&expected_price_uuid=01a2378c-fe70-8030-6317-ae47bd31aa3b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QgR2wFGU1xu8CJaJ26EmvQ&expected_price_source=share&expected_price_currency=twd&expected_price=5355",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8747.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1957,11 +1977,11 @@
       }
     },
     "HKG_MFM:2027-01-04_2027-01-08": {
-      "tp_price": 7622.0,
+      "tp_price": 7621.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_7104&search_date=30112026&expected_price_uuid=01a22aee-36d4-8031-2fba-7af158241c8c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2829",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6222.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6221.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -1979,32 +1999,32 @@
     },
     "HKG_MFM:2027-01-05_2027-01-08": {},
     "HKG_MFM:2027-01-06_2027-01-08": {
-      "tp_price": 6655.0,
+      "tp_price": 6684.0,
       "tp_airline": "香港快運／澳門航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992470001799254500000125TPEHKG_8ea960c7da8814c48cbc9b2772eed57c_4668&search_date=30112026&expected_price_uuid=01a22ccc-d623-8030-630c-978ac3926f78&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1862",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5255.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992701001799277900000130TPEHKG_ba10605d9799ce802c8d9c2ca1b56d73_4763&search_date=02122026&expected_price_uuid=01a2385e-0dda-8031-6a6e-68eff175df12&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1892",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5284.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
-        "flight_no": "UO 113／NX 2902",
-        "depart_time": "14:50",
-        "arrive_time": "16:55",
+        "flight_no": "UO 117／NX 2902",
+        "depart_time": "21:15",
+        "arrive_time": "23:25",
         "return_depart_time": "08:00",
         "origin_airport": "TPE",
         "destination_airport": "HKG",
-        "duration_to": 125,
+        "duration_to": 130,
         "duration_back": 95,
         "split": true,
         "airline_code": "UO"
       }
     },
     "HKG:2027-01-17_2027-01-18": {
-      "tp_price": 7349.0,
+      "tp_price": 7348.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1701HKG1?t=UO18001941001800201600000125TPEHKG_7e9e95406e1ec3fa38e3d1b61abe589f_4971&search_date=01122026&expected_price_uuid=01a23241-8c17-8040-27c1-0edb04c5be98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1976",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4549.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4548.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2026,7 +2046,7 @@
       "tp_price": 6784.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1701HKG1?t=UO18001941001800201600000125TPEHKG_7e9e95406e1ec3fa38e3d1b61abe589f_4971&search_date=01122026&expected_price_uuid=01a23241-8c17-8040-27c1-0edb04c5be98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1976",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5384.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -2046,11 +2066,11 @@
     "MFM_HKG:2027-01-17_2027-01-18": {},
     "MFM_HKG:2027-01-17_2027-01-22": {},
     "HKG:2026-12-06_2026-12-11": {
-      "tp_price": 9092.0,
+      "tp_price": 9091.0,
       "tp_airline": "大灣區航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0612HKG1?t=HB17966001001796607900000130TPEHKG_c26bff1025bc4dd62428e5fe346b0ffc_6652&search_date=02122026&expected_price_uuid=01a2369e-f90d-8031-689b-77b57c2e00f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2640",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6172.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0612HKG1?t=HB17966001001796607900000130TPEHKG_c26bff1025bc4dd62428e5fe346b0ffc_6652&search_date=02122026&expected_price_uuid=01a2369e-f90d-8031-689b-77b57c2e00f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2639",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6171.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2070,7 +2090,7 @@
       "tp_price": 9170.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0812HKG1?t=UO17967414001796748900000125TPEHKG_367f48414bb8782fdc9e413364b5d00b_7095&search_date=01122026&expected_price_uuid=01a22f7b-4496-8030-e601-d21e703962c0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2838",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6370.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2089,11 +2109,11 @@
     },
     "HKG:2026-12-08_2026-12-09": {},
     "HKG_MFM:2027-01-07_2027-01-08": {
-      "tp_price": 6669.0,
+      "tp_price": 6668.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE0701HKG1?t=UO17993301001799337600000125TPEHKG_7b46e52d02cee858cb54dd1322069ec2_4698&search_date=26112026&expected_price_uuid=01a2165f-bd90-8030-2da2-24f70aeea99b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1876",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5269.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5268.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2112,11 +2132,11 @@
     "MFM:2026-12-17_2026-12-21": {},
     "HKG:2027-01-14_2027-01-16": {},
     "HKG:2027-01-14_2027-01-18": {
-      "tp_price": 7216.0,
+      "tp_price": 7215.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1401HKG1?t=UO17999349001799942400000125TPEHKG_fb63a82d8e797015a9998fbc39dd6798_4593&search_date=29112026&expected_price_uuid=01a227e9-f59b-8030-2576-13e2f6595326&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1843",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 4416.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4415.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2141,14 +2161,34 @@
     "HKG:2026-12-30_2026-12-31": {},
     "HKG:2027-01-20_2027-01-22": {},
     "HKG:2027-01-20_2027-01-25": {},
-    "HKG_MFM:2027-01-20_2027-01-21": {},
+    "HKG_MFM:2027-01-20_2027-01-21": {
+      "tp_price": 6695.0,
+      "tp_airline": "香港快運／澳門航空",
+      "tp_url": "https://www.aviasales.com/search/TPE2001HKG1?t=UO18004566001800464100000125TPEHKG_38a58a73a6a39155af2985c410abbf21_4749&search_date=02122026&expected_price_uuid=01a23894-95ca-8030-a0a7-32a13537f9fa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1887",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5295.0,
+      "tp_bag_fee": 1400.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "UO 113／NX 2902",
+        "depart_time": "14:50",
+        "arrive_time": "16:55",
+        "return_depart_time": "08:00",
+        "origin_airport": "TPE",
+        "destination_airport": "HKG",
+        "duration_to": 125,
+        "duration_back": 95,
+        "split": true,
+        "airline_code": "UO"
+      }
+    },
     "HKG:2027-01-09_2027-01-11": {},
     "HKG:2027-01-19_2027-01-22": {},
     "HKG_MFM:2027-01-19_2027-01-21": {
       "tp_price": 6725.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1901HKG1?t=UO18003933001800401100000130TPEHKG_f7c4bdc2a9e804e542dc5d7224245c71_4809&search_date=30112026&expected_price_uuid=01a22d30-9f5f-8030-e0d4-5bbe4aac7442&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1917",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5325.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -2176,11 +2216,11 @@
     "HKG:2026-12-07_2026-12-10": {},
     "HKG:2026-12-07_2026-12-11": {},
     "HKG:2026-12-08_2026-12-13": {
-      "tp_price": 9407.0,
+      "tp_price": 9406.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE0812HKG1?t=UO17967414001796748900000125TPEHKG_367f48414bb8782fdc9e413364b5d00b_7095&search_date=01122026&expected_price_uuid=01a22f7b-4496-8030-e601-d21e703962c0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2838",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6487.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6486.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2197,11 +2237,11 @@
       }
     },
     "HKG:2026-12-10_2026-12-13": {
-      "tp_price": 8998.0,
+      "tp_price": 8997.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE1012HKG1?t=UO17969244001796931900000125TPEHKG_19dcc272f28bda96aeec6cea8e2d1a84_6101&search_date=30112026&expected_price_uuid=01a22ae3-955b-8031-6b6b-251caa7f1d44&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2429",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6078.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6077.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2218,11 +2258,11 @@
       }
     },
     "HKG:2026-12-11_2026-12-13": {
-      "tp_price": 9038.0,
+      "tp_price": 9037.0,
       "tp_airline": "大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE1112HKG1?t=HB17970321001797039900000130TPEHKG_d73d169861774a45241e555ef88f3b37_5910&search_date=01122026&expected_price_uuid=01a233aa-83c5-8031-6528-0545fa51ebea&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2349",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5998.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5997.0,
       "tp_bag_fee": 3040.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2239,11 +2279,11 @@
       }
     },
     "HKG:2026-12-12_2026-12-13": {
-      "tp_price": 9457.0,
+      "tp_price": 9456.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE1212HKG1?t=UO17970837001797091200000125TPEHKG_20082ca527497305be564079ec7d2e4d_7255&search_date=30112026&expected_price_uuid=01a22aa0-6785-8030-a53e-4c633d1283e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2888",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 6537.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6536.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2271,7 +2311,7 @@
       "tp_price": 7309.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1901HKG1?t=UO18003933001800401100000130TPEHKG_f7c4bdc2a9e804e542dc5d7224245c71_4809&search_date=30112026&expected_price_uuid=01a22d30-9f5f-8030-e0d4-5bbe4aac7442&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1917",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4509.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2305,7 +2345,7 @@
       "tp_price": 10788.0,
       "tp_airline": "大灣區航空／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1512HKG1?t=HB17973345001797342000000125TPEHKG_6671835d247c172cb6bff13af21d05f4_5930&search_date=01122026&expected_price_uuid=01a22f15-a1a8-8031-2a22-e435b5b43bad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2372",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 9268.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
@@ -2337,7 +2377,7 @@
       "tp_price": 12030.0,
       "tp_airline": "大灣區航空／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1512HKG1?t=HB17973345001797342000000125TPEHKG_6671835d247c172cb6bff13af21d05f4_5930&search_date=01122026&expected_price_uuid=01a22f15-a1a8-8031-2a22-e435b5b43bad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=lqHfXKu2TKSS-Yf6lODJ9w&expected_price_source=share&expected_price_currency=twd&expected_price=2372",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 10510.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
@@ -2362,11 +2402,11 @@
     "HKG:2027-01-10_2027-01-13": {},
     "HKG:2027-01-10_2027-01-15": {},
     "MFM_HKG:2026-12-11_2026-12-13": {
-      "tp_price": 10137.0,
+      "tp_price": 10135.0,
       "tp_airline": "星宇航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4968",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8617.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4967",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8615.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2383,11 +2423,11 @@
       }
     },
     "MFM_HKG:2026-12-11_2026-12-14": {
-      "tp_price": 9415.0,
+      "tp_price": 9414.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4968",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8015.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4967",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8014.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2404,11 +2444,11 @@
       }
     },
     "MFM_HKG:2026-12-11_2026-12-15": {
-      "tp_price": 9091.0,
+      "tp_price": 9090.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4968",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7691.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4967",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7690.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2425,11 +2465,11 @@
       }
     },
     "MFM_HKG:2026-12-11_2026-12-16": {
-      "tp_price": 9511.0,
+      "tp_price": 9509.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4968",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8111.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4967",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8109.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2449,7 +2489,7 @@
       "tp_price": 9098.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE3112HKG01011?t=UO17987286001798736100000125TPEHKG17988054001798811700000105HKGTPE_f4a8080c224ad1a4cb97ab9d9c594291_15738&search_date=26112026&expected_price_uuid=01a21736-9bce-8040-a781-f33cdbb53e25&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mrYrx_rrlSMVYV-BSwWYBQ&expected_price_source=share&expected_price_currency=twd&expected_price=6298",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6298.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2470,7 +2510,7 @@
       "tp_price": 7656.0,
       "tp_airline": "澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1801MFM1?t=NX18003030001800309900000115TPEMFM_a2a96218f3ee4780037cb6048a3c59a4_10597&search_date=26112026&expected_price_uuid=01a21826-58dc-8030-6544-358cfadf47d1&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=44bIklBMOABMIudGDFL_Wg&expected_price_source=share&expected_price_currency=twd&expected_price=4248",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7656.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -2492,7 +2532,7 @@
       "tp_price": 8114.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE0912HKG1?t=UO17968509001796858700000130TPEHKG_69bfcdd696f1f62d0bc10ddf9113a7da_5918&search_date=01122026&expected_price_uuid=01a22fe0-62de-8030-a341-ef5d103f719d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2369",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5194.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -2513,7 +2553,7 @@
       "tp_price": 8174.0,
       "tp_airline": "香港快運／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE1012HKG1?t=UO17969244001796931900000125TPEHKG_19dcc272f28bda96aeec6cea8e2d1a84_6101&search_date=30112026&expected_price_uuid=01a22ae3-955b-8031-6b6b-251caa7f1d44&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2429",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5254.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -2534,7 +2574,7 @@
       "tp_price": 8214.0,
       "tp_airline": "大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE1112HKG1?t=HB17970321001797039900000130TPEHKG_d73d169861774a45241e555ef88f3b37_5910&search_date=01122026&expected_price_uuid=01a233aa-83c5-8031-6528-0545fa51ebea&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2349",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5174.0,
       "tp_bag_fee": 3040.0,
       "tp_bag_estimated": false,
@@ -2553,11 +2593,11 @@
     },
     "MFM_HKG:2026-12-10_2026-12-12": {},
     "MFM_HKG:2026-12-11_2026-12-12": {
-      "tp_price": 9313.0,
+      "tp_price": 9312.0,
       "tp_airline": "星宇航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4968",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7793.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1112MFM1?t=JX17970099001797017100000120TPEMFM_ea7c63e3d8ac691589a75e6f59d5afab_12504&search_date=02122026&expected_price_uuid=01a2384a-0091-8030-2943-1fc430d24030&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=4967",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7792.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2577,7 +2617,7 @@
       "tp_price": 11683.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1812HKG1?t=UO17976054001797612900000125TPEHKG_fc357e8195eee4271d7707630e46e713_5341&search_date=26112026&expected_price_uuid=01a219b3-3ccb-8031-62e2-99cd4b227429&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2145",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 10283.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -2598,7 +2638,7 @@
       "tp_price": 11037.0,
       "tp_airline": "星宇航空",
       "tp_url": "https://www.aviasales.com/search/TPE1612MFM20121?t=JX17974419001797449100000120TPEMFM17977989001797805500000110MFMTPE_6eb37e0cd27b1eaa7bbd6a21d14aab9d_27501&search_date=27112026&expected_price_uuid=01a21b54-8614-8040-ad9e-51a053c80a1f&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=C09mQ450EByblEGQdqCEZw&expected_price_source=share&expected_price_currency=twd&expected_price=11037",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 11037.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -2619,7 +2659,7 @@
       "tp_price": 9255.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1612HKG18121?t=UO17974326001797440100000125TPEHKG17976192001797625500000105HKGTPE_f18371680e5cbb8d338c3ffc7b9e5f4d_16064&search_date=28112026&expected_price_uuid=01a21f8c-cbe0-8040-2c1b-35f3d61a345d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AP9LqoGXz3dPRfvg6_mCdA&expected_price_source=share&expected_price_currency=twd&expected_price=6455",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6455.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2640,7 +2680,7 @@
       "tp_price": 11917.0,
       "tp_airline": "長榮航空",
       "tp_url": "https://www.aviasales.com/search/TPE2412MFM28121?t=BR17981298001798136700000115TPEMFM17984448001798450500000095MFMTPE_aef9a219daff4503183a467b30e1dbe0_29498&search_date=29112026&expected_price_uuid=01a224d5-f468-8040-a537-64e5e5486a2a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TQ_LK24YPH3QNtzJvYhoBw&expected_price_source=share&expected_price_currency=twd&expected_price=11917",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 11917.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -2659,11 +2699,11 @@
     },
     "HKG:2026-12-28_2026-12-29": {},
     "HKG:2026-12-28_2027-01-02": {
-      "tp_price": 9976.0,
+      "tp_price": 9975.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2812HKG1?t=HB17985012001798508700000125TPEHKG_f03ac8d0207561047ceb757752e0c880_10469&search_date=29112026&expected_price_uuid=01a2256e-fbb0-8031-69a8-c5a213d409d0&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=FLBtpnBp8g3wHlge5lRHdQ&expected_price_source=share&expected_price_currency=twd&expected_price=4229",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7056.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7055.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2680,11 +2720,11 @@
       }
     },
     "MFM_HKG:2026-12-26_2026-12-27": {
-      "tp_price": 14401.0,
+      "tp_price": 14400.0,
       "tp_airline": "澳門航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2612MFM1?t=NX17982813001798288500000120TPEMFM_23bf19fe3e932cd3d5e09d485e5269f5_18691&search_date=29112026&expected_price_uuid=01a2269b-1a05-8031-2a4e-393c5d69b9fb&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=h88yB-SDwizpS7Vx33O5Dg&expected_price_source=share&expected_price_currency=twd&expected_price=7500",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 13001.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 13000.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2705,7 +2745,7 @@
       "tp_price": 7890.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1412HKG1?t=UO17972565001797264000000125TPEHKG_89196a99e23c6dcaa33e76d1a4873692_5946&search_date=02122026&expected_price_uuid=01a235ad-f5ea-8030-e014-b90db7e33e67&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2367",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5090.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2726,7 +2766,7 @@
       "tp_price": 7522.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1412HKG16121?t=UO17972598001797267300000125TPEHKG17974464001797452700000105HKGTPE_977c3f53d95dd00100833bb3effec680_11878&search_date=01122026&expected_price_uuid=01a23247-d1e9-8040-62d7-cdd03a1464e5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=AP9LqoGXz3dPRfvg6_mCdA&expected_price_source=share&expected_price_currency=twd&expected_price=4722",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4722.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2747,7 +2787,7 @@
       "tp_price": 9034.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1412HKG1?t=UO17972565001797264000000125TPEHKG_89196a99e23c6dcaa33e76d1a4873692_5946&search_date=02122026&expected_price_uuid=01a235ad-f5ea-8030-e014-b90db7e33e67&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2367",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6234.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2768,7 +2808,7 @@
       "tp_price": 10663.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1412HKG1?t=UO17972565001797264000000125TPEHKG_89196a99e23c6dcaa33e76d1a4873692_5946&search_date=02122026&expected_price_uuid=01a235ad-f5ea-8030-e014-b90db7e33e67&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2367",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 9263.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -2789,7 +2829,7 @@
       "tp_price": 11905.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1412HKG1?t=UO17972565001797264000000125TPEHKG_89196a99e23c6dcaa33e76d1a4873692_5946&search_date=02122026&expected_price_uuid=01a235ad-f5ea-8030-e014-b90db7e33e67&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2367",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 10505.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -2810,7 +2850,7 @@
       "tp_price": 8552.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1312HKG1?t=HB17972049001797212700000130TPEHKG_4adfeeb837f68abf714c6b900d01d641_6471&search_date=30112026&expected_price_uuid=01a22b95-83cc-8040-6399-31661a10fc9d&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2585",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5632.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -2831,7 +2871,7 @@
       "tp_price": 8228.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1312HKG1?t=HB17972049001797212700000130TPEHKG_4adfeeb837f68abf714c6b900d01d641_6471&search_date=30112026&expected_price_uuid=01a22b95-83cc-8040-6399-31661a10fc9d&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2585",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5308.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -2849,11 +2889,11 @@
       }
     },
     "HKG:2026-12-13_2026-12-16": {
-      "tp_price": 8648.0,
+      "tp_price": 8647.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1312HKG1?t=HB17972049001797212700000130TPEHKG_4adfeeb837f68abf714c6b900d01d641_6471&search_date=30112026&expected_price_uuid=01a22b95-83cc-8040-6399-31661a10fc9d&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2585",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 5728.0,
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 5727.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -2873,7 +2913,7 @@
       "tp_price": 11001.0,
       "tp_airline": "大灣區航空／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE1312HKG1?t=HB17972049001797212700000130TPEHKG_4adfeeb837f68abf714c6b900d01d641_6471&search_date=30112026&expected_price_uuid=01a22b95-83cc-8040-6399-31661a10fc9d&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2585",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 9481.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
@@ -2894,7 +2934,7 @@
       "tp_price": 7238.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1401HKG1?t=UO17999349001799942400000125TPEHKG_fb63a82d8e797015a9998fbc39dd6798_4593&search_date=29112026&expected_price_uuid=01a227e9-f59b-8030-2576-13e2f6595326&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1843",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4438.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2915,7 +2955,7 @@
       "tp_price": 8243.0,
       "tp_airline": "澳門航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1801MFM1?t=NX18003030001800309900000115TPEMFM_a2a96218f3ee4780037cb6048a3c59a4_10597&search_date=26112026&expected_price_uuid=01a21826-58dc-8030-6544-358cfadf47d1&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=44bIklBMOABMIudGDFL_Wg&expected_price_source=share&expected_price_currency=twd&expected_price=4248",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6843.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -2936,7 +2976,7 @@
       "tp_price": 7371.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1701HKG1?t=UO18001941001800201600000125TPEHKG_7e9e95406e1ec3fa38e3d1b61abe589f_4971&search_date=01122026&expected_price_uuid=01a23241-8c17-8040-27c1-0edb04c5be98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1976",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4571.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -2957,7 +2997,7 @@
       "tp_price": 7707.0,
       "tp_airline": "長榮航空",
       "tp_url": "https://www.aviasales.com/search/TPE1812MFM22121?t=BR17976114001797618300000115TPEMFM17979705001797976800000105MFMTPE_39e184179efd4b7a6201bc29ca9a2518_19266&search_date=01122026&expected_price_uuid=01a23023-1fca-8040-21a4-b946c0eec3e6&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=IsVoAE89GLljDcJmxn77GA&expected_price_source=share&expected_price_currency=twd&expected_price=7707",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7707.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -2978,7 +3018,7 @@
       "tp_price": 8969.0,
       "tp_airline": "星宇航空／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE0712MFM1?t=JX17966295001796636700000120TPEMFM_fcd10cc31febd3806270d431ac75d541_11946&search_date=01122026&expected_price_uuid=01a230c6-340a-8040-a8aa-188efb4453e5&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=4758",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7449.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
@@ -2999,7 +3039,7 @@
       "tp_price": 8732.0,
       "tp_airline": "星宇航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0712MFM1?t=JX17966295001796636700000120TPEMFM_fcd10cc31febd3806270d431ac75d541_11946&search_date=01122026&expected_price_uuid=01a230c6-340a-8040-a8aa-188efb4453e5&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=4758",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7332.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -3020,7 +3060,7 @@
       "tp_price": 9690.0,
       "tp_airline": "星宇航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE0712MFM1?t=JX17966295001796636700000120TPEMFM_fcd10cc31febd3806270d431ac75d541_11946&search_date=01122026&expected_price_uuid=01a230c6-340a-8040-a8aa-188efb4453e5&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=4758",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 8290.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -3041,7 +3081,7 @@
       "tp_price": 9103.0,
       "tp_airline": "星宇航空／大灣區航空",
       "tp_url": "https://www.aviasales.com/search/TPE0712MFM1?t=JX17966295001796636700000120TPEMFM_fcd10cc31febd3806270d431ac75d541_11946&search_date=01122026&expected_price_uuid=01a230c6-340a-8040-a8aa-188efb4453e5&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=4758",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7583.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
@@ -3062,7 +3102,7 @@
       "tp_price": 7309.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1901HKG1?t=UO18003933001800401100000130TPEHKG_f7c4bdc2a9e804e542dc5d7224245c71_4809&search_date=30112026&expected_price_uuid=01a22d30-9f5f-8030-e0d4-5bbe4aac7442&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1917",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 4509.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -3085,7 +3125,7 @@
       "tp_price": 8240.0,
       "tp_airline": "澳門航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1801MFM1?t=NX18003030001800309900000115TPEMFM_a2a96218f3ee4780037cb6048a3c59a4_10597&search_date=26112026&expected_price_uuid=01a21826-58dc-8030-6544-358cfadf47d1&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=44bIklBMOABMIudGDFL_Wg&expected_price_source=share&expected_price_currency=twd&expected_price=4248",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6840.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -3106,7 +3146,7 @@
       "tp_price": 8902.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1312HKG1?t=HB17972049001797212700000130TPEHKG_4adfeeb837f68abf714c6b900d01d641_6471&search_date=30112026&expected_price_uuid=01a22b95-83cc-8040-6399-31661a10fc9d&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=2585",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5982.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -3127,7 +3167,7 @@
       "tp_price": 8564.0,
       "tp_airline": "香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE1412HKG1?t=UO17972565001797264000000125TPEHKG_89196a99e23c6dcaa33e76d1a4873692_5946&search_date=02122026&expected_price_uuid=01a235ad-f5ea-8030-e014-b90db7e33e67&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2367",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 5764.0,
       "tp_bag_fee": 2800.0,
       "tp_bag_estimated": false,
@@ -3145,11 +3185,11 @@
       }
     },
     "MFM:2026-12-16_2026-12-18": {
-      "tp_price": 11903.0,
+      "tp_price": 11902.0,
       "tp_airline": "星宇航空／澳門航空",
-      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5007",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 11903.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5006",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 11902.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3166,11 +3206,11 @@
       }
     },
     "MFM:2026-12-16_2026-12-19": {
-      "tp_price": 13145.0,
+      "tp_price": 13144.0,
       "tp_airline": "星宇航空／澳門航空",
-      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5007",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 13145.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5006",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 13144.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3187,11 +3227,11 @@
       }
     },
     "MFM_HKG:2026-12-16_2026-12-17": {
-      "tp_price": 9804.0,
+      "tp_price": 9803.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5007",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8404.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5006",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8403.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3208,11 +3248,11 @@
       }
     },
     "MFM_HKG:2026-12-16_2026-12-19": {
-      "tp_price": 10274.0,
+      "tp_price": 10273.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5007",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8874.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5006",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8873.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3229,11 +3269,11 @@
       }
     },
     "MFM_HKG:2026-12-16_2026-12-20": {
-      "tp_price": 9839.0,
+      "tp_price": 9838.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5007",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8439.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5006",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8438.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3250,11 +3290,11 @@
       }
     },
     "MFM_HKG:2026-12-16_2026-12-21": {
-      "tp_price": 10131.0,
+      "tp_price": 10129.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5007",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8731.0,
+      "tp_url": "https://www.aviasales.com/search/TPE1612MFM1?t=JX17974419001797449100000120TPEMFM_ce27ee588fd59cbbeca4229175463008_12576&search_date=02122026&expected_price_uuid=01a2354c-96ce-8030-2695-d28fe5526a4f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=8plkB_i62nDVGNFj2FK3UQ&expected_price_source=share&expected_price_currency=twd&expected_price=5006",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8729.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3271,11 +3311,11 @@
       }
     },
     "MFM:2026-12-05_2026-12-06": {
-      "tp_price": 9538.0,
+      "tp_price": 9537.0,
       "tp_airline": "長榮航空／澳門航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 9538.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 9537.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3295,7 +3335,7 @@
       "tp_price": 11211.0,
       "tp_airline": "澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE2612MFM1?t=NX17982813001798288500000120TPEMFM_23bf19fe3e932cd3d5e09d485e5269f5_18691&search_date=29112026&expected_price_uuid=01a2269b-1a05-8031-2a4e-393c5d69b9fb&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=h88yB-SDwizpS7Vx33O5Dg&expected_price_source=share&expected_price_currency=twd&expected_price=7500",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 11211.0,
       "tp_bag_fee": 0.0,
       "tp_bag_estimated": false,
@@ -3316,7 +3356,7 @@
       "tp_price": 7864.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE2512HKG1?t=UO17982102001798217700000125TPEHKG_9c7a2b3f2375f268cfafe301d5a7d9ae_6903&search_date=30112026&expected_price_uuid=01a22ee2-a5e3-8030-21d1-78dfd5effb1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2753",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6464.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -3337,7 +3377,7 @@
       "tp_price": 8358.0,
       "tp_airline": "香港快運／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE2612HKG1?t=UO17982966001798304100000125TPEHKG_92d29a5e78b65a31a03e27cdbc1df635_8102&search_date=27112026&expected_price_uuid=01a21c7d-8fb3-8030-a33e-a148ed3bc152&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=3247",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6958.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
@@ -3358,7 +3398,7 @@
       "tp_price": 9460.0,
       "tp_airline": "大灣區航空／澳門航空",
       "tp_url": "https://www.aviasales.com/search/TPE2812HKG1?t=HB17985012001798508700000125TPEHKG_f03ac8d0207561047ceb757752e0c880_10469&search_date=29112026&expected_price_uuid=01a2256e-fbb0-8031-69a8-c5a213d409d0&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=FLBtpnBp8g3wHlge5lRHdQ&expected_price_source=share&expected_price_currency=twd&expected_price=4229",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 7940.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
@@ -3375,13 +3415,33 @@
         "airline_code": "HB"
       }
     },
-    "MFM_HKG:2026-12-05_2026-12-06": {},
-    "MFM_HKG:2026-12-05_2026-12-08": {
-      "tp_price": 9412.0,
+    "MFM_HKG:2026-12-05_2026-12-06": {
+      "tp_price": 10722.0,
       "tp_airline": "長榮航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7892.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 9202.0,
+      "tp_bag_fee": 1520.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "BR 805／HB 704",
+        "depart_time": "16:30",
+        "arrive_time": "18:25",
+        "return_depart_time": "19:00",
+        "origin_airport": "TPE",
+        "destination_airport": "MFM",
+        "duration_to": 115,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "BR"
+      }
+    },
+    "MFM_HKG:2026-12-05_2026-12-08": {
+      "tp_price": 9411.0,
+      "tp_airline": "長榮航空／大灣區航空",
+      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7891.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3398,11 +3458,11 @@
       }
     },
     "MFM_HKG:2026-12-05_2026-12-10": {
-      "tp_price": 9175.0,
+      "tp_price": 9174.0,
       "tp_airline": "長榮航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7775.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0512MFM1?t=BR17964882001796495100000115TPEMFM_14bd336d58c084bfe43ddb9a2bdda6b3_13107&search_date=02122026&expected_price_uuid=01a236b2-bdd6-8031-6eda-51806094ffa9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7774.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3419,11 +3479,11 @@
       }
     },
     "MFM_HKG:2026-12-08_2026-12-10": {
-      "tp_price": 9175.0,
+      "tp_price": 9174.0,
       "tp_airline": "長榮航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7775.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7774.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3440,11 +3500,11 @@
       }
     },
     "MFM_HKG:2026-12-08_2026-12-11": {
-      "tp_price": 10133.0,
+      "tp_price": 10132.0,
       "tp_airline": "長榮航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8733.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8732.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3461,11 +3521,11 @@
       }
     },
     "MFM_HKG:2026-12-08_2026-12-12": {
-      "tp_price": 9546.0,
+      "tp_price": 9545.0,
       "tp_airline": "長榮航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8026.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8025.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3482,11 +3542,11 @@
       }
     },
     "MFM_HKG:2026-12-08_2026-12-13": {
-      "tp_price": 10370.0,
+      "tp_price": 10368.0,
       "tp_airline": "長榮航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5201",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8850.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0812MFM1?t=BR17967474001796754300000115TPEMFM_0fd05270cbb73559e866aae996b242b6_13107&search_date=02122026&expected_price_uuid=01a236b2-6517-8030-ef30-059be6880999&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=fKBrlsn5egW6Kv-zpS9VjA&expected_price_source=share&expected_price_currency=twd&expected_price=5200",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8848.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3503,11 +3563,11 @@
       }
     },
     "MFM_HKG:2026-12-09_2026-12-10": {
-      "tp_price": 9105.0,
+      "tp_price": 9104.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5131",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7705.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5130",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7704.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3524,11 +3584,11 @@
       }
     },
     "MFM_HKG:2026-12-09_2026-12-11": {
-      "tp_price": 10063.0,
+      "tp_price": 10062.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5131",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8663.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5130",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8662.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3545,11 +3605,11 @@
       }
     },
     "MFM_HKG:2026-12-09_2026-12-12": {
-      "tp_price": 9476.0,
+      "tp_price": 9475.0,
       "tp_airline": "星宇航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5131",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 7956.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5130",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 7955.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3566,11 +3626,11 @@
       }
     },
     "MFM_HKG:2026-12-09_2026-12-13": {
-      "tp_price": 10300.0,
+      "tp_price": 10298.0,
       "tp_airline": "星宇航空／大灣區航空",
-      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5131",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8780.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5130",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8778.0,
       "tp_bag_fee": 1520.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3587,11 +3647,11 @@
       }
     },
     "MFM_HKG:2026-12-09_2026-12-14": {
-      "tp_price": 9578.0,
+      "tp_price": 9577.0,
       "tp_airline": "星宇航空／香港快運",
-      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5131",
-      "tp_at": "2026-12-03T03:51:04+08:00",
-      "tp_fare": 8178.0,
+      "tp_url": "https://www.aviasales.com/search/TPE0912MFM1?t=JX17968023001796809500000120TPEMFM_1023e5137c51844ef8e50cd9debf3b58_12931&search_date=02122026&expected_price_uuid=01a236b0-2e70-8030-62ad-015e993fdb0b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=fFySEWGRDNh2mSepYQqOcA&expected_price_source=share&expected_price_currency=twd&expected_price=5130",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 8177.0,
       "tp_bag_fee": 1400.0,
       "tp_bag_estimated": false,
       "tp_flight": {
@@ -3611,7 +3671,7 @@
       "tp_price": 9840.0,
       "tp_airline": "大灣區航空／香港快運",
       "tp_url": "https://www.aviasales.com/search/TPE2812HKG1?t=HB17985012001798508700000125TPEHKG_f03ac8d0207561047ceb757752e0c880_10469&search_date=29112026&expected_price_uuid=01a2256e-fbb0-8031-69a8-c5a213d409d0&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=FLBtpnBp8g3wHlge5lRHdQ&expected_price_source=share&expected_price_currency=twd&expected_price=4229",
-      "tp_at": "2026-12-03T03:51:04+08:00",
+      "tp_at": "2026-12-03T06:51:06+08:00",
       "tp_fare": 6920.0,
       "tp_bag_fee": 2920.0,
       "tp_bag_estimated": false,
@@ -3626,6 +3686,111 @@
         "duration_back": 105,
         "split": true,
         "airline_code": "HB"
+      }
+    },
+    "HKG:2027-01-17_2027-01-20": {
+      "tp_price": 7310.0,
+      "tp_airline": "香港快運",
+      "tp_url": "https://www.aviasales.com/search/TPE1701HKG1?t=UO18001941001800201600000125TPEHKG_7e9e95406e1ec3fa38e3d1b61abe589f_4971&search_date=01122026&expected_price_uuid=01a23241-8c17-8040-27c1-0edb04c5be98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1976",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4510.0,
+      "tp_bag_fee": 2800.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "UO 111／UO 112",
+        "depart_time": "13:55",
+        "arrive_time": "16:00",
+        "return_depart_time": "12:10",
+        "origin_airport": "TPE",
+        "destination_airport": "HKG",
+        "duration_to": 125,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "UO"
+      }
+    },
+    "HKG:2027-01-19_2027-01-20": {
+      "tp_price": 7251.0,
+      "tp_airline": "香港快運",
+      "tp_url": "https://www.aviasales.com/search/TPE1901HKG1?t=UO18003933001800401100000130TPEHKG_f7c4bdc2a9e804e542dc5d7224245c71_4809&search_date=30112026&expected_price_uuid=01a22d30-9f5f-8030-e0d4-5bbe4aac7442&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1917",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4451.0,
+      "tp_bag_fee": 2800.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "UO 117／UO 112",
+        "depart_time": "21:15",
+        "arrive_time": "23:25",
+        "return_depart_time": "12:10",
+        "origin_airport": "TPE",
+        "destination_airport": "HKG",
+        "duration_to": 130,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "UO"
+      }
+    },
+    "HKG:2027-01-20_2027-01-23": {
+      "tp_price": 7279.0,
+      "tp_airline": "香港快運",
+      "tp_url": "https://www.aviasales.com/search/TPE2001HKG1?t=UO18004566001800464100000125TPEHKG_38a58a73a6a39155af2985c410abbf21_4749&search_date=02122026&expected_price_uuid=01a23894-95ca-8030-a0a7-32a13537f9fa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1887",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4479.0,
+      "tp_bag_fee": 2800.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "UO 113／UO 116",
+        "depart_time": "14:50",
+        "arrive_time": "16:55",
+        "return_depart_time": "18:40",
+        "origin_airport": "TPE",
+        "destination_airport": "HKG",
+        "duration_to": 125,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "UO"
+      }
+    },
+    "HKG:2027-01-20_2027-01-24": {
+      "tp_price": 7279.0,
+      "tp_airline": "香港快運",
+      "tp_url": "https://www.aviasales.com/search/TPE2001HKG1?t=UO18004566001800464100000125TPEHKG_38a58a73a6a39155af2985c410abbf21_4749&search_date=02122026&expected_price_uuid=01a23894-95ca-8030-a0a7-32a13537f9fa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1887",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 4479.0,
+      "tp_bag_fee": 2800.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "UO 113／UO 112",
+        "depart_time": "14:50",
+        "arrive_time": "16:55",
+        "return_depart_time": "12:10",
+        "origin_airport": "TPE",
+        "destination_airport": "HKG",
+        "duration_to": 125,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "UO"
+      }
+    },
+    "MFM_HKG:2027-01-18_2027-01-20": {
+      "tp_price": 8182.0,
+      "tp_airline": "澳門航空／香港快運",
+      "tp_url": "https://www.aviasales.com/search/TPE1801MFM1?t=NX18003030001800309900000115TPEMFM_a2a96218f3ee4780037cb6048a3c59a4_10597&search_date=26112026&expected_price_uuid=01a21826-58dc-8030-6544-358cfadf47d1&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=44bIklBMOABMIudGDFL_Wg&expected_price_source=share&expected_price_currency=twd&expected_price=4248",
+      "tp_at": "2026-12-03T06:51:06+08:00",
+      "tp_fare": 6782.0,
+      "tp_bag_fee": 1400.0,
+      "tp_bag_estimated": false,
+      "tp_flight": {
+        "flight_no": "NX 2905／UO 112",
+        "depart_time": "20:10",
+        "arrive_time": "22:05",
+        "return_depart_time": "12:10",
+        "origin_airport": "TPE",
+        "destination_airport": "MFM",
+        "duration_to": 115,
+        "duration_back": 105,
+        "split": true,
+        "airline_code": "NX"
       }
     }
   },
@@ -44044,583 +44209,583 @@
       "route": "HKG",
       "price": 7522.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-09_2026-12-13|2026-12-03": {
       "route": "HKG",
-      "price": 8938.0,
+      "price": 8937.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-31_2027-01-01|2026-12-03": {
       "route": "HKG",
       "price": 9098.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-16_2026-12-18|2026-12-03": {
       "route": "HKG",
       "price": 9255.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-19_2026-12-23|2026-12-03": {
       "route": "HKG",
-      "price": 9331.0,
+      "price": 9330.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-22_2026-12-24|2026-12-03": {
       "route": "HKG",
       "price": 10226.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-20_2026-12-23|2026-12-03": {
       "route": "HKG",
-      "price": 10156.0,
+      "price": 10154.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-24_2026-12-27|2026-12-03": {
       "route": "HKG",
       "price": 10599.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-06_2027-01-10|2026-12-03": {
       "route": "HKG",
-      "price": 7140.0,
+      "price": 7139.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-13_2027-01-17|2026-12-03": {
       "route": "HKG",
       "price": 7243.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-14_2027-01-18|2026-12-03": {
       "route": "HKG",
-      "price": 7216.0,
+      "price": 7215.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-07_2027-01-10|2026-12-03": {
       "route": "HKG",
-      "price": 7253.0,
+      "price": 7252.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-14_2027-01-17|2026-12-03": {
       "route": "HKG",
       "price": 7445.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-05_2027-01-09|2026-12-03": {
       "route": "HKG",
       "price": 7530.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-04_2027-01-07|2026-12-03": {
       "route": "HKG",
       "price": 8206.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-12_2026-12-16|2026-12-03": {
       "route": "MFM",
       "price": 6430.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-06_2026-12-10|2026-12-03": {
       "route": "MFM",
       "price": 6564.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-18_2026-12-22|2026-12-03": {
       "route": "MFM",
       "price": 7707.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-16_2026-12-20|2026-12-03": {
       "route": "MFM",
       "price": 11037.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-24_2026-12-28|2026-12-03": {
       "route": "MFM",
       "price": 11917.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2027-01-07_2027-01-11|2026-12-03": {
       "route": "MFM",
       "price": 6596.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2027-01-05_2027-01-09|2026-12-03": {
       "route": "MFM",
       "price": 6699.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-05_2026-12-08|2026-12-03": {
       "route": "HKG",
-      "price": 8876.0,
+      "price": 8875.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-05_2026-12-10|2026-12-03": {
       "route": "HKG",
-      "price": 8639.0,
+      "price": 8638.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-06_2026-12-08|2026-12-03": {
       "route": "HKG",
-      "price": 8371.0,
+      "price": 8370.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-06_2026-12-10|2026-12-03": {
       "route": "HKG",
-      "price": 8134.0,
+      "price": 8133.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-06_2026-12-11|2026-12-03": {
       "route": "HKG",
-      "price": 9092.0,
+      "price": 9091.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-08_2026-12-10|2026-12-03": {
       "route": "HKG",
       "price": 8212.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-08_2026-12-11|2026-12-03": {
       "route": "HKG",
       "price": 9170.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-08_2026-12-12|2026-12-03": {
       "route": "HKG",
       "price": 8583.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-08_2026-12-13|2026-12-03": {
       "route": "HKG",
-      "price": 9407.0,
+      "price": 9406.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-09_2026-12-10|2026-12-03": {
       "route": "HKG",
       "price": 7743.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-09_2026-12-11|2026-12-03": {
       "route": "HKG",
       "price": 8701.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-09_2026-12-12|2026-12-03": {
       "route": "HKG",
       "price": 8114.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-09_2026-12-14|2026-12-03": {
       "route": "HKG",
       "price": 8216.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-10_2026-12-11|2026-12-03": {
       "route": "HKG",
       "price": 8761.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-10_2026-12-12|2026-12-03": {
       "route": "HKG",
       "price": 8174.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-10_2026-12-13|2026-12-03": {
       "route": "HKG",
-      "price": 8998.0,
+      "price": 8997.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-10_2026-12-14|2026-12-03": {
       "route": "HKG",
       "price": 8276.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-10_2026-12-15|2026-12-03": {
       "route": "HKG",
       "price": 7952.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-11_2026-12-12|2026-12-03": {
       "route": "HKG",
       "price": 8214.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-11_2026-12-13|2026-12-03": {
       "route": "HKG",
-      "price": 9038.0,
+      "price": 9037.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-11_2026-12-14|2026-12-03": {
       "route": "HKG",
       "price": 8316.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-11_2026-12-15|2026-12-03": {
       "route": "HKG",
       "price": 7992.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-11_2026-12-16|2026-12-03": {
       "route": "HKG",
-      "price": 8412.0,
+      "price": 8411.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-12_2026-12-13|2026-12-03": {
       "route": "HKG",
-      "price": 9457.0,
+      "price": 9456.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-12_2026-12-14|2026-12-03": {
       "route": "HKG",
       "price": 8735.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-12_2026-12-15|2026-12-03": {
       "route": "HKG",
       "price": 8411.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-12_2026-12-16|2026-12-03": {
       "route": "HKG",
-      "price": 8831.0,
+      "price": 8830.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-12_2026-12-17|2026-12-03": {
       "route": "HKG",
       "price": 9085.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-13_2026-12-14|2026-12-03": {
       "route": "HKG",
       "price": 8552.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-13_2026-12-15|2026-12-03": {
       "route": "HKG",
       "price": 8228.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-13_2026-12-16|2026-12-03": {
       "route": "HKG",
-      "price": 8648.0,
+      "price": 8647.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-13_2026-12-17|2026-12-03": {
       "route": "HKG",
       "price": 8902.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-14_2026-12-15|2026-12-03": {
       "route": "HKG",
       "price": 7890.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-14_2026-12-17|2026-12-03": {
       "route": "HKG",
       "price": 8564.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-14_2026-12-19|2026-12-03": {
       "route": "HKG",
       "price": 9034.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-15_2026-12-16|2026-12-03": {
       "route": "HKG",
-      "price": 8435.0,
+      "price": 8434.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-15_2026-12-17|2026-12-03": {
       "route": "HKG",
       "price": 8689.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-15_2026-12-19|2026-12-03": {
       "route": "HKG",
       "price": 9159.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-15_2026-12-20|2026-12-03": {
       "route": "HKG",
       "price": 8724.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-18_2026-12-19|2026-12-03": {
       "route": "HKG",
       "price": 8812.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-18_2026-12-20|2026-12-03": {
       "route": "HKG",
       "price": 8377.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-18_2026-12-22|2026-12-03": {
       "route": "HKG",
-      "price": 8705.0,
+      "price": 8704.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-18_2026-12-23|2026-12-03": {
       "route": "HKG",
       "price": 9770.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-19_2026-12-20|2026-12-03": {
       "route": "HKG",
       "price": 8495.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-19_2026-12-22|2026-12-03": {
       "route": "HKG",
-      "price": 8823.0,
+      "price": 8822.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-19_2026-12-24|2026-12-03": {
       "route": "HKG",
       "price": 10352.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-20_2026-12-22|2026-12-03": {
       "route": "HKG",
-      "price": 9317.0,
+      "price": 9316.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-20_2026-12-24|2026-12-03": {
       "route": "HKG",
       "price": 10846.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-24_2026-12-26|2026-12-03": {
       "route": "HKG",
-      "price": 10270.0,
+      "price": 10269.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-25_2026-12-26|2026-12-03": {
       "route": "HKG",
-      "price": 9912.0,
+      "price": 9911.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-25_2026-12-27|2026-12-03": {
       "route": "HKG",
-      "price": 11054.0,
+      "price": 11053.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-26_2026-12-27|2026-12-03": {
       "route": "HKG",
-      "price": 11548.0,
+      "price": 11547.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-28_2027-01-01|2026-12-03": {
       "route": "HKG",
       "price": 9840.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-28_2027-01-02|2026-12-03": {
       "route": "HKG",
-      "price": 9976.0,
+      "price": 9975.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-01_2027-01-02|2026-12-03": {
       "route": "HKG",
-      "price": 9795.0,
+      "price": 9793.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-01_2027-01-03|2026-12-03": {
       "route": "HKG",
-      "price": 10427.0,
+      "price": 10426.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-01_2027-01-04|2026-12-03": {
       "route": "HKG",
-      "price": 9871.0,
+      "price": 9870.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-01_2027-01-05|2026-12-03": {
       "route": "HKG",
-      "price": 9550.0,
+      "price": 9549.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-02_2027-01-03|2026-12-03": {
       "route": "HKG",
-      "price": 10503.0,
+      "price": 10502.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-02_2027-01-04|2026-12-03": {
       "route": "HKG",
-      "price": 9947.0,
+      "price": 9946.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-02_2027-01-05|2026-12-03": {
       "route": "HKG",
-      "price": 9626.0,
+      "price": 9625.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-02_2027-01-07|2026-12-03": {
       "route": "HKG",
-      "price": 9621.0,
+      "price": 9620.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-03_2027-01-04|2026-12-03": {
       "route": "HKG",
-      "price": 9659.0,
+      "price": 9658.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-03_2027-01-05|2026-12-03": {
       "route": "HKG",
-      "price": 9338.0,
+      "price": 9337.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-03_2027-01-07|2026-12-03": {
       "route": "HKG",
-      "price": 9333.0,
+      "price": 9332.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-03_2027-01-08|2026-12-03": {
       "route": "HKG",
-      "price": 9891.0,
+      "price": 9890.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-04_2027-01-05|2026-12-03": {
       "route": "HKG",
       "price": 8211.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-04_2027-01-08|2026-12-03": {
       "route": "HKG",
       "price": 8764.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-04_2027-01-09|2026-12-03": {
       "route": "HKG",
       "price": 8227.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-06_2027-01-07|2026-12-03": {
       "route": "HKG",
-      "price": 7239.0,
+      "price": 7269.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-06_2027-01-08|2026-12-03": {
       "route": "HKG",
-      "price": 7797.0,
+      "price": 7827.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-06_2027-01-09|2026-12-03": {
       "route": "HKG",
-      "price": 7260.0,
+      "price": 7290.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-07_2027-01-08|2026-12-03": {
       "route": "HKG",
       "price": 7811.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-07_2027-01-09|2026-12-03": {
       "route": "HKG",
       "price": 7274.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-08_2027-01-09|2026-12-03": {
       "route": "HKG",
       "price": 7630.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-08_2027-01-10|2026-12-03": {
       "route": "HKG",
@@ -44632,361 +44797,409 @@
       "route": "HKG",
       "price": 7238.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-17_2027-01-18|2026-12-03": {
       "route": "HKG",
-      "price": 7349.0,
+      "price": 7348.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-17_2027-01-19|2026-12-03": {
       "route": "HKG",
       "price": 7371.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-19_2027-01-23|2026-12-03": {
       "route": "HKG",
       "price": 7309.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2027-01-19_2027-01-24|2026-12-03": {
       "route": "HKG",
       "price": 7309.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-05_2026-12-06|2026-12-03": {
       "route": "MFM",
-      "price": 9538.0,
+      "price": 9537.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-16_2026-12-18|2026-12-03": {
       "route": "MFM",
-      "price": 11903.0,
+      "price": 11902.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-16_2026-12-19|2026-12-03": {
       "route": "MFM",
-      "price": 13145.0,
+      "price": 13144.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2026-12-26_2026-12-30|2026-12-03": {
       "route": "MFM",
       "price": 11211.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM:2027-01-18_2027-01-21|2026-12-03": {
       "route": "MFM",
       "price": 7656.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-05_2026-12-06|2026-12-03": {
       "route": "HKG_MFM",
-      "price": 9002.0,
+      "price": 9001.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-13_2026-12-18|2026-12-03": {
       "route": "HKG_MFM",
       "price": 11001.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-14_2026-12-18|2026-12-03": {
       "route": "HKG_MFM",
       "price": 10663.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-14_2026-12-19|2026-12-03": {
       "route": "HKG_MFM",
       "price": 11905.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-15_2026-12-18|2026-12-03": {
       "route": "HKG_MFM",
       "price": 10788.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-15_2026-12-19|2026-12-03": {
       "route": "HKG_MFM",
       "price": 12030.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-18_2026-12-19|2026-12-03": {
       "route": "HKG_MFM",
       "price": 11683.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-24_2026-12-26|2026-12-03": {
       "route": "HKG_MFM",
       "price": 9071.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-25_2026-12-26|2026-12-03": {
       "route": "HKG_MFM",
       "price": 8713.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-25_2026-12-30|2026-12-03": {
       "route": "HKG_MFM",
       "price": 7864.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-26_2026-12-30|2026-12-03": {
       "route": "HKG_MFM",
       "price": 8358.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2026-12-28_2026-12-30|2026-12-03": {
       "route": "HKG_MFM",
       "price": 9460.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2027-01-03_2027-01-08|2026-12-03": {
       "route": "HKG_MFM",
-      "price": 8749.0,
+      "price": 8747.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2027-01-04_2027-01-08|2026-12-03": {
       "route": "HKG_MFM",
-      "price": 7622.0,
+      "price": 7621.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2027-01-06_2027-01-08|2026-12-03": {
       "route": "HKG_MFM",
-      "price": 6655.0,
+      "price": 6684.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2027-01-07_2027-01-08|2026-12-03": {
       "route": "HKG_MFM",
-      "price": 6669.0,
+      "price": 6668.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2027-01-17_2027-01-21|2026-12-03": {
       "route": "HKG_MFM",
       "price": 6784.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG_MFM:2027-01-19_2027-01-21|2026-12-03": {
       "route": "HKG_MFM",
       "price": 6725.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-05_2026-12-08|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9412.0,
+      "price": 9411.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-05_2026-12-10|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9175.0,
+      "price": 9174.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-07_2026-12-08|2026-12-03": {
       "route": "MFM_HKG",
       "price": 8969.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-07_2026-12-10|2026-12-03": {
       "route": "MFM_HKG",
       "price": 8732.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-07_2026-12-11|2026-12-03": {
       "route": "MFM_HKG",
       "price": 9690.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-07_2026-12-12|2026-12-03": {
       "route": "MFM_HKG",
       "price": 9103.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-08_2026-12-10|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9175.0,
+      "price": 9174.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-08_2026-12-11|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10133.0,
+      "price": 10132.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-08_2026-12-12|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9546.0,
+      "price": 9545.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-08_2026-12-13|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10370.0,
+      "price": 10368.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-09_2026-12-10|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9105.0,
+      "price": 9104.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-09_2026-12-11|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10063.0,
+      "price": 10062.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-09_2026-12-12|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9476.0,
+      "price": 9475.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-09_2026-12-13|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10300.0,
+      "price": 10298.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-09_2026-12-14|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9578.0,
+      "price": 9577.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-11_2026-12-12|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9313.0,
+      "price": 9312.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-11_2026-12-13|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10137.0,
+      "price": 10135.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-11_2026-12-14|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9415.0,
+      "price": 9414.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-11_2026-12-15|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9091.0,
+      "price": 9090.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-11_2026-12-16|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9511.0,
+      "price": 9509.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-16_2026-12-17|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9804.0,
+      "price": 9803.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-16_2026-12-19|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10274.0,
+      "price": 10273.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-16_2026-12-20|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 9839.0,
+      "price": 9838.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-26_2026-12-27|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 14401.0,
+      "price": 14400.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2027-01-18_2027-01-19|2026-12-03": {
       "route": "MFM_HKG",
       "price": 8243.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2027-01-18_2027-01-23|2026-12-03": {
       "route": "MFM_HKG",
       "price": 8240.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-18_2026-12-21|2026-12-03": {
       "route": "HKG",
-      "price": 8669.0,
+      "price": 8668.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-19_2026-12-21|2026-12-03": {
       "route": "HKG",
-      "price": 8787.0,
+      "price": 8786.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-20_2026-12-21|2026-12-03": {
       "route": "HKG",
-      "price": 9281.0,
+      "price": 9280.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-20_2026-12-25|2026-12-03": {
       "route": "HKG",
-      "price": 10007.0,
+      "price": 10006.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "HKG:2026-12-24_2026-12-25|2026-12-03": {
       "route": "HKG",
-      "price": 10361.0,
+      "price": 10360.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
     },
     "MFM_HKG:2026-12-16_2026-12-21|2026-12-03": {
       "route": "MFM_HKG",
-      "price": 10131.0,
+      "price": 10129.0,
       "basis": "total",
-      "at": "2026-12-03T03:51:04+08:00"
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "HKG:2026-12-05_2026-12-06|2026-12-03": {
+      "route": "HKG",
+      "price": 10186.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "HKG:2027-01-17_2027-01-20|2026-12-03": {
+      "route": "HKG",
+      "price": 7310.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "HKG:2027-01-19_2027-01-20|2026-12-03": {
+      "route": "HKG",
+      "price": 7251.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "HKG:2027-01-20_2027-01-23|2026-12-03": {
+      "route": "HKG",
+      "price": 7279.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "HKG:2027-01-20_2027-01-24|2026-12-03": {
+      "route": "HKG",
+      "price": 7279.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "HKG_MFM:2027-01-20_2027-01-21|2026-12-03": {
+      "route": "HKG_MFM",
+      "price": 6695.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "MFM_HKG:2026-12-05_2026-12-06|2026-12-03": {
+      "route": "MFM_HKG",
+      "price": 10722.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
+    },
+    "MFM_HKG:2027-01-18_2027-01-20|2026-12-03": {
+      "route": "MFM_HKG",
+      "price": 8182.0,
+      "basis": "total",
+      "at": "2026-12-03T06:51:06+08:00"
     }
   },
   "typical_ranges": [],
@@ -45256,10 +45469,10 @@
   "stats": {
     "alerts_sent": 11,
     "digests_sent": 31,
-    "runs": 357
+    "runs": 358
   },
-  "last_run_at": "2026-12-03T03:51:04+08:00",
-  "last_tp_count": 157,
+  "last_run_at": "2026-12-03T06:51:06+08:00",
+  "last_tp_count": 165,
   "market_daily": {
     "2026-11-02": {
       "HKG": {
@@ -45789,20 +46002,20 @@
     },
     "2026-12-03": {
       "HKG": {
-        "n": 101,
-        "sum": 886958.0
+        "n": 106,
+        "sum": 926306.0
       },
       "MFM": {
         "n": 12,
-        "sum": 110403.0
+        "sum": 110400.0
       },
       "HKG_MFM": {
-        "n": 18,
-        "sum": 163742.0
+        "n": 19,
+        "sum": 170461.0
       },
       "MFM_HKG": {
-        "n": 27,
-        "sum": 261226.0
+        "n": 29,
+        "sum": 280104.0
       }
     }
   },
@@ -45879,7 +46092,7 @@
     "ptt:/bbs/Japan_Travel/M.1793613790.A.58B.html": "2026-11-04T09:35:27+08:00",
     "ptt:/bbs/Japan_Travel/M.1793599723.A.2B4.html": "2026-11-04T09:35:27+08:00",
     "news:CBMimgNBVV95cUxQOXR3UzRreldDVlR1Q3h0UEY2RjN0TU9MN29qclVKTm9QSGVaMHlJQWtKbzJyNVRtSHZBdVc2Ylp4VE5ZXzRWVEl0MnNOczlnSE0wTjh6LXpGaTBZdjl0bXFuUHVFaTBCR1djbFhIYXVQcWdGSHRURVlRNzdsVUZ1ZjJvTDB0SHZOZDYwTDFvT0hGTmNTVEtma3FNaDZFTHdJbEl6V0pCYnRtT3MyTzk2bnNxRFBCVEp2N2JleTdYRm44Z09qb21zQllsUzI3OTU1TjFNSzdSd01TckY5MVNha1pLWXg1eGpBc19yaGp6MTJ5dG5oRFBVNGpqbXZ1aTNudFRfcXBiMkNQVEQzblRUajFHbDhOQXpZOE5nLVF6dFN1cVVlZy1teG00LV9tYWpfYjMxNW5qZ2FhOGxfT3lLallqOTFqZm1ieExURkJWLVB3X2ljYXliMFVBRlowZnJYdEMyMk93d2czWUFYNlhkWXpRb194bDNxOWUydklKMUZiRmhIcnVYa2FYejE4Zm14VDdoelh0QU5MQQ": "2026-11-04T09:35:27+08:00",
-    "hkexpress:twinbound_flashsale_20261020": "2026-12-03T03:51:04+08:00",
+    "hkexpress:twinbound_flashsale_20261020": "2026-12-03T06:51:06+08:00",
     "news:CBMiZEFVX3lxTE5rVXRob2VBT29iQi1IS0E5MnN4Z2ptOVYzYVNfS1hEeV9TSU5GX0MtY3ZNanBld2dLT0NHV3J1UWJfUk50d1AyX3hKVU5qdHk3MlZMbktmMjB3a0JOazVJOGxoQnU": "2026-11-04T10:10:34+08:00",
     "news:CBMiiAFBVV95cUxNYnZHVFQ0OTRxVnFoOG9RTW9hbzE5MVB5VTNHZ3lXZjdqT1dfTzVsbFBRS3FLRGtHZm84R2dtN2o0OUlfLW1lY1F1alVrb1JTQ3JSNTlPa1dpRk5LR2F4bGNuRFZLOXNxcVVxbUNiUmtXc3lmTjZfczc5bHlCcG9fSHBKM3pCOGls": "2026-11-04T10:10:34+08:00",
     "news:CBMiTEFVX3lxTE9ENDdIZFlDN0UyT29ibjNjZWMtLVJ0WExhb1V5NmEydWVmS200T21kX3R3R3g5OUIxM3VPdVZlRU5uT3g4UlBNWUVsVTHSAVJBVV95cUxQTGNnTWxZRDlXblBNR1VyN1YwYkdoODMzbGVGMUtsVHkzcW1aZFhuai1lbWdUUHlWSVF4eWEybEpqZW9MMk9WSUxrNEVzb29EU1lB": "2026-11-04T14:33:22+08:00",
