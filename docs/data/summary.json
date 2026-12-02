@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:51:44+08:00",
+  "generated_at": "2026-12-02T12:34:33+08:00",
   "app": "低飛 LowFly",
   "routes": [
     {
@@ -20,7 +20,7 @@
       "color": "#B0124F",
       "good_price": 4500.0,
       "baseline": {
-        "value": 8019.0,
+        "value": 8019.5,
         "google_low": null,
         "google_high": null,
         "n_ranges": 0,
@@ -30,19 +30,19 @@
         "min_samples": 15
       },
       "average": {
-        "value": 8306,
+        "value": 8305,
         "samples": 4432,
         "days": 30
       },
       "market": {
         "updated_at": "2026-12-02T00:52:32+08:00",
         "past_3m": {
-          "total": 8306,
+          "total": 8305,
           "n": 4432,
           "days": 31
         },
         "past_6m": {
-          "total": 8306,
+          "total": 8305,
           "n": 4432,
           "days": 31
         },
@@ -122,7 +122,7 @@
         "fare": 4343.0,
         "bag_fee": 2800.0,
         "bag_estimated": false,
-        "ratio": 0.8907594463150019,
+        "ratio": 0.8907039092212732,
         "airline": "香港快運",
         "flight_no": "UO 113／UO 112",
         "depart_time": "14:50",
@@ -138,10 +138,10 @@
           "手提＋隨身物品合計 7kg，腰包也算一件"
         ],
         "verified": false,
-        "checked_at": "2026-12-02T09:51:44+08:00",
+        "checked_at": "2026-12-02T12:34:33+08:00",
         "price_level": null,
         "tp_price": 7143.0,
-        "tp_at": "2026-12-02T09:51:44+08:00",
+        "tp_at": "2026-12-02T12:34:33+08:00",
         "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992470001799254500000125TPEHKG_8ea960c7da8814c48cbc9b2772eed57c_4668&search_date=30112026&expected_price_uuid=01a22ccc-d623-8030-630c-978ac3926f78&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1862",
         "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-06+return+2027-01-10+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -280,10 +280,10 @@
         "airline_code": "NX",
         "notes": [],
         "verified": false,
-        "checked_at": "2026-12-02T09:51:44+08:00",
+        "checked_at": "2026-12-02T12:34:33+08:00",
         "price_level": null,
         "tp_price": 6430.0,
-        "tp_at": "2026-12-02T09:51:44+08:00",
+        "tp_at": "2026-12-02T12:34:33+08:00",
         "url": "https://www.aviasales.com/search/TPE1212MFM16121?t=NX17971110001797117900000115TPEMFM17974224001797428400000100MFMTPE_de3568361150329bb6dcfa8215146221_15916&search_date=28112026&expected_price_uuid=01a222a5-8866-8040-2f5e-674be4f18f50&static_fare_key=TY%7CP0%7CH0%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=IBjkUC5LEAJjR7vLkuW71g&expected_price_source=share&expected_price_currency=twd&expected_price=6430",
         "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+MFM+2026-12-12+return+2026-12-16+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -316,19 +316,19 @@
         "min_samples": 15
       },
       "average": {
-        "value": 8332,
+        "value": 8331,
         "samples": 744,
         "days": 30
       },
       "market": {
         "updated_at": "2026-12-02T00:52:32+08:00",
         "past_3m": {
-          "total": 8332,
+          "total": 8331,
           "n": 744,
           "days": 22
         },
         "past_6m": {
-          "total": 8332,
+          "total": 8331,
           "n": 744,
           "days": 22
         },
@@ -418,10 +418,10 @@
           "手提＋隨身物品合計 7kg，腰包也算一件"
         ],
         "verified": false,
-        "checked_at": "2026-12-02T09:51:44+08:00",
+        "checked_at": "2026-12-02T12:34:33+08:00",
         "price_level": null,
         "tp_price": 6528.0,
-        "tp_at": "2026-12-02T09:51:44+08:00",
+        "tp_at": "2026-12-02T12:34:33+08:00",
         "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992470001799254500000125TPEHKG_8ea960c7da8814c48cbc9b2772eed57c_4668&search_date=30112026&expected_price_uuid=01a22ccc-d623-8030-630c-978ac3926f78&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=1862",
         "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-06%2C+MFM+to+TPE+2027-01-08%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -554,10 +554,10 @@
         "airline_code": "NX",
         "notes": [],
         "verified": false,
-        "checked_at": "2026-12-02T09:51:44+08:00",
+        "checked_at": "2026-12-02T12:34:33+08:00",
         "price_level": null,
         "tp_price": 8240.0,
-        "tp_at": "2026-12-02T09:51:44+08:00",
+        "tp_at": "2026-12-02T12:34:33+08:00",
         "url": "https://www.aviasales.com/search/TPE1801MFM1?t=NX18003030001800309900000115TPEMFM_a2a96218f3ee4780037cb6048a3c59a4_10597&search_date=26112026&expected_price_uuid=01a21826-58dc-8030-6544-358cfadf47d1&static_fare_key=TY%7CP1%7CH1%7CL1_1_32%7CCH0%7CR0%7CTBC1&itinerary_key=44bIklBMOABMIudGDFL_Wg&expected_price_source=share&expected_price_currency=twd&expected_price=4248",
         "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+MFM+2027-01-18%2C+HKG+to+TPE+2027-01-23%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -599,7 +599,7 @@
   "stats": {
     "alerts_sent": 11,
     "digests_sent": 31,
-    "runs": 350
+    "runs": 351
   },
   "schedule": {
     "runs_per_day": 4,
@@ -624,7 +624,7 @@
     "alerts_7d": 0,
     "sales_7d": 21,
     "sample_days": 31,
-    "runs": 350
+    "runs": 351
   },
   "airline_sales": {
     "enabled": true,
