@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:24:40+08:00",
+  "generated_at": "2026-12-17T12:51:16+08:00",
   "app": "低飛 LowFly",
   "routes": [
     {
@@ -138,10 +138,10 @@
           "手提＋隨身物品合計 7kg，腰包也算一件"
         ],
         "verified": false,
-        "checked_at": "2026-12-17T10:24:40+08:00",
+        "checked_at": "2026-12-17T12:51:16+08:00",
         "price_level": null,
         "tp_price": 7133.0,
-        "tp_at": "2026-12-17T10:24:40+08:00",
+        "tp_at": "2026-12-17T12:51:16+08:00",
         "url": "https://www.aviasales.com/search/TPE1401HKG17011?t=UO17999613001799969100000130TPEHKG18001878001800194100000105HKGTPE_f90e6669b0b105af2c5ff4636228fabf_10907&search_date=14122026&expected_price_uuid=01a27527-2e40-8040-25f3-584f6082c25b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_Wj_IdirILu0J7tEzyU1OQ&expected_price_source=share&expected_price_currency=twd&expected_price=4333",
         "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-14+return+2027-01-17+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -280,10 +280,10 @@
         "airline_code": "JX",
         "notes": [],
         "verified": false,
-        "checked_at": "2026-12-17T10:24:40+08:00",
+        "checked_at": "2026-12-17T12:51:16+08:00",
         "price_level": null,
         "tp_price": 6877.0,
-        "tp_at": "2026-12-17T10:24:40+08:00",
+        "tp_at": "2026-12-17T12:51:16+08:00",
         "url": "https://www.aviasales.com/search/TPE1801MFM20011?t=JX18002892001800296400000120TPEMFM18004419001800448200000105MFMTPE_0edb5d055213efcc4844d11c8822714d_17259&search_date=12122026&expected_price_uuid=01a2687d-23ee-8040-abb8-a6a804e062d5&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=HUAy3N0QzGtJ0PoORhggZw&expected_price_source=share&expected_price_currency=twd&expected_price=6877",
         "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+MFM+2027-01-18+return+2027-01-20+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -418,10 +418,10 @@
           "手提＋隨身物品合計 7kg，腰包也算一件"
         ],
         "verified": false,
-        "checked_at": "2026-12-17T10:24:40+08:00",
+        "checked_at": "2026-12-17T12:51:16+08:00",
         "price_level": null,
         "tp_price": 6514.0,
-        "tp_at": "2026-12-17T10:24:40+08:00",
+        "tp_at": "2026-12-17T12:51:16+08:00",
         "url": "https://www.aviasales.com/search/TPE1201HKG1?t=UO17997621001799769600000125TPEHKG_25546f396654ea4a92df1133525018cd_4689&search_date=15122026&expected_price_uuid=01a27950-336d-8030-2784-0a69fb5ad90d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=1871",
         "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-12%2C+MFM+to+TPE+2027-01-13%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
       }
@@ -562,12 +562,12 @@
     "monthly_safety": 10,
     "reserve_for_candidates": 3,
     "reverify_hours": 12,
-    "tp_pairs": 106
+    "tp_pairs": 105
   },
   "stats": {
     "alerts_sent": 11,
     "digests_sent": 46,
-    "runs": 508
+    "runs": 509
   },
   "schedule": {
     "runs_per_day": 4,
@@ -590,9 +590,9 @@
   "team": {
     "report_date": "2026-12-14",
     "alerts_7d": 0,
-    "sales_7d": 25,
+    "sales_7d": 26,
     "sample_days": 46,
-    "runs": 508
+    "runs": 509
   },
   "airline_sales": {
     "enabled": true,
