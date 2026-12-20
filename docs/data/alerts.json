@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-20T18:51:14+08:00",
+  "generated_at": "2026-12-20T21:26:33+08:00",
   "alerts": [
+    {
+      "pair_key": "HKG:2026-12-23_2026-12-25",
+      "route_id": "HKG",
+      "route_label": "桃園 ⇄ 香港",
+      "alerted_at": "2026-12-20T21:26:33+08:00",
+      "price_at_alert": 6558.0,
+      "baseline_at_alert": 8205.0,
+      "ratio_at_alert": 0.7992687385740402,
+      "airline": "國泰航空",
+      "latest_price": 6558.0,
+      "min_price_after": 6558.0,
+      "outbound": "2026-12-23",
+      "inbound": "2026-12-25",
+      "verdict": "持平"
+    },
     {
       "pair_key": "HKG_MFM:2026-12-01_2026-12-04",
       "route_id": "HKG_MFM",
