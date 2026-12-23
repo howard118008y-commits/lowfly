@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:51:25+08:00",
+  "generated_at": "2026-12-24T00:51:08+08:00",
   "alerts": [
     {
       "pair_key": "HKG:2026-12-23_2026-12-25",
@@ -14,7 +14,7 @@
       "min_price_after": 6558.0,
       "outbound": "2026-12-23",
       "inbound": "2026-12-25",
-      "verdict": "持平"
+      "verdict": "已結束"
     },
     {
       "pair_key": "HKG_MFM:2026-12-01_2026-12-04",
