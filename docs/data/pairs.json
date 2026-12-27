@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:51:13+08:00",
+  "generated_at": "2026-12-28T06:55:28+08:00",
   "baseline": {
     "HKG": 8306.5,
     "MFM": 7847.0,
@@ -99,10 +99,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 11137.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3012HKG02011?t=HB17986305001798638000000125TPEHKG17989152001798921500000105HKGTPE_f03844c89a82f16dcbee92b8e0c1a31f_20072&search_date=26122026&expected_price_uuid=01a2b3df-aea2-8040-2a4f-c755258b1713&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EWrkWsIMvRwO3R41jmDU_A&expected_price_source=share&expected_price_currency=twd&expected_price=8097",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2026-12-30+return+2027-01-02+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -198,10 +198,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9923.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3112HKG1?t=HB17987601001798767900000130TPEHKG_4da26f3f8e788e21dc0c2feb01a539da_10549&search_date=26122026&expected_price_uuid=01a2b151-03a0-8031-6557-7302077691d3&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=4256",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2026-12-31+return+2027-01-01+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -231,10 +231,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10413.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3112HKG1?t=HB17987601001798767900000130TPEHKG_4da26f3f8e788e21dc0c2feb01a539da_10549&search_date=26122026&expected_price_uuid=01a2b151-03a0-8031-6557-7302077691d3&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=4256",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2026-12-31+return+2027-01-02+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -264,10 +264,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10513.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3112HKG03011?t=HB17987601001798767900000130TPEHKG17989659001798972500000110HKGTPE_1b7262a1c1d0f3a8f1d46896fffddb44_18524&search_date=26122026&expected_price_uuid=01a2b104-58c4-8030-6796-d51b5b7ea964&static_fare_key=TY%7CP0%7CH0%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=jkO1bfqncSr8mCR_sEHKDg&expected_price_source=share&expected_price_currency=twd&expected_price=7473",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2026-12-31+return+2027-01-03+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -297,10 +297,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10095.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3112HKG1?t=HB17987601001798767900000130TPEHKG_4da26f3f8e788e21dc0c2feb01a539da_10549&search_date=26122026&expected_price_uuid=01a2b151-03a0-8031-6557-7302077691d3&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=4256",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2026-12-31+return+2027-01-04+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -330,10 +330,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9778.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3112HKG1?t=HB17987601001798767900000130TPEHKG_4da26f3f8e788e21dc0c2feb01a539da_10549&search_date=26122026&expected_price_uuid=01a2b151-03a0-8031-6557-7302077691d3&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=nZ6gST95jNlyBaDTAEYtTQ&expected_price_source=share&expected_price_currency=twd&expected_price=4256",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2026-12-31+return+2027-01-05+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -365,10 +365,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10305.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988381001798845900000130TPEHKG_84e9d57dd26472d2cd9246620d2e4fc5_10575&search_date=27122026&expected_price_uuid=01a2b613-f9f8-8031-66e9-54a6241f3c03&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=4268",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-01+return+2027-01-02+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -400,10 +400,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 11170.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988381001798845900000130TPEHKG_84e9d57dd26472d2cd9246620d2e4fc5_10575&search_date=27122026&expected_price_uuid=01a2b613-f9f8-8031-66e9-54a6241f3c03&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=4268",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-01+return+2027-01-03+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -435,10 +435,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9987.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988381001798845900000130TPEHKG_84e9d57dd26472d2cd9246620d2e4fc5_10575&search_date=27122026&expected_price_uuid=01a2b613-f9f8-8031-66e9-54a6241f3c03&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=4268",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-01+return+2027-01-04+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -470,10 +470,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9670.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988381001798845900000130TPEHKG_84e9d57dd26472d2cd9246620d2e4fc5_10575&search_date=27122026&expected_price_uuid=01a2b613-f9f8-8031-66e9-54a6241f3c03&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=4268",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-01+return+2027-01-05+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -505,10 +505,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9559.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0101HKG1?t=UO17988381001798845900000130TPEHKG_84e9d57dd26472d2cd9246620d2e4fc5_10575&search_date=27122026&expected_price_uuid=01a2b613-f9f8-8031-66e9-54a6241f3c03&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=4268",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-01+return+2027-01-06+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -538,10 +538,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 12123.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0201HKG1?t=HB17989254001798932600000120TPEHKG_c168c890fd7509211791d239393502ab_12639&search_date=27122026&expected_price_uuid=01a2b707-33e7-8030-a5fc-bf3de164525b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=T9M5QTW4aPw6DQFejCwoDA&expected_price_source=share&expected_price_currency=twd&expected_price=5101",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-02+return+2027-01-03+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -571,10 +571,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10940.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0201HKG1?t=HB17989254001798932600000120TPEHKG_c168c890fd7509211791d239393502ab_12639&search_date=27122026&expected_price_uuid=01a2b707-33e7-8030-a5fc-bf3de164525b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=T9M5QTW4aPw6DQFejCwoDA&expected_price_source=share&expected_price_currency=twd&expected_price=5101",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-02+return+2027-01-04+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -604,10 +604,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10623.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0201HKG1?t=HB17989254001798932600000120TPEHKG_c168c890fd7509211791d239393502ab_12639&search_date=27122026&expected_price_uuid=01a2b707-33e7-8030-a5fc-bf3de164525b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=T9M5QTW4aPw6DQFejCwoDA&expected_price_source=share&expected_price_currency=twd&expected_price=5101",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-02+return+2027-01-05+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -637,10 +637,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10512.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0201HKG1?t=HB17989254001798932600000120TPEHKG_c168c890fd7509211791d239393502ab_12639&search_date=27122026&expected_price_uuid=01a2b707-33e7-8030-a5fc-bf3de164525b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=T9M5QTW4aPw6DQFejCwoDA&expected_price_source=share&expected_price_currency=twd&expected_price=5101",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-02+return+2027-01-06+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -670,10 +670,10 @@
       "airline_code": "HB",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10668.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0201HKG1?t=HB17989254001798932600000120TPEHKG_c168c890fd7509211791d239393502ab_12639&search_date=27122026&expected_price_uuid=01a2b707-33e7-8030-a5fc-bf3de164525b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=T9M5QTW4aPw6DQFejCwoDA&expected_price_source=share&expected_price_currency=twd&expected_price=5101",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-02+return+2027-01-07+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -705,10 +705,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 12021.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0301HKG1?t=UO17989845001798992000000125TPEHKG_7b94e42196b90008e39e8c39d858d620_15623&search_date=26122026&expected_price_uuid=01a2b3d8-e25c-8030-2920-ffea5c7110fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=6302",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-03+return+2027-01-04+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -740,10 +740,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 11704.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0301HKG1?t=UO17989845001798992000000125TPEHKG_7b94e42196b90008e39e8c39d858d620_15623&search_date=26122026&expected_price_uuid=01a2b3d8-e25c-8030-2920-ffea5c7110fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=6302",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-03+return+2027-01-05+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -775,10 +775,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 11593.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0301HKG1?t=UO17989845001798992000000125TPEHKG_7b94e42196b90008e39e8c39d858d620_15623&search_date=26122026&expected_price_uuid=01a2b3d8-e25c-8030-2920-ffea5c7110fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=6302",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-03+return+2027-01-06+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -810,10 +810,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 11749.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0301HKG1?t=UO17989845001798992000000125TPEHKG_7b94e42196b90008e39e8c39d858d620_15623&search_date=26122026&expected_price_uuid=01a2b3d8-e25c-8030-2920-ffea5c7110fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=6302",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-03+return+2027-01-07+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -878,10 +878,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8780.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_8374&search_date=26122026&expected_price_uuid=01a2b3e7-e66d-8030-e044-9980b06a9e70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=3378",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-04+return+2027-01-05+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -913,10 +913,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8669.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_8374&search_date=26122026&expected_price_uuid=01a2b3e7-e66d-8030-e044-9980b06a9e70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=3378",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-04+return+2027-01-06+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -948,10 +948,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8825.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_8374&search_date=26122026&expected_price_uuid=01a2b3e7-e66d-8030-e044-9980b06a9e70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=3378",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-04+return+2027-01-07+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -983,10 +983,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8820.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0401HKG08011?t=UO17990973001799105100000130TPEHKG17994102001799416500000105HKGTPE_85ed3c89181a6b79f6a6d0d9da039719_14959&search_date=24122026&expected_price_uuid=01a2a860-0a87-8040-6835-a7a5f8bacba2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BgfQcNn8049hGAdAj2PiPw&expected_price_source=share&expected_price_currency=twd&expected_price=6020",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-04+return+2027-01-08+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1018,10 +1018,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8786.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0401HKG1?t=UO17990973001799105100000130TPEHKG_2efdb9a1357af8fb157d8efdb95f0807_8374&search_date=26122026&expected_price_uuid=01a2b3e7-e66d-8030-e044-9980b06a9e70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=3378",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-04+return+2027-01-09+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1053,10 +1053,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7757.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0501HKG1?t=UO17991606001799168100000125TPEHKG_155a3e85f41f7241a62057e02f82c0b9_6112&search_date=26122026&expected_price_uuid=01a2b136-6329-8030-a108-37250f6d0186&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2466",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-05+return+2027-01-06+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1088,10 +1088,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7913.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0501HKG1?t=UO17991606001799168100000125TPEHKG_155a3e85f41f7241a62057e02f82c0b9_6112&search_date=26122026&expected_price_uuid=01a2b136-6329-8030-a108-37250f6d0186&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2466",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-05+return+2027-01-07+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1156,10 +1156,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7874.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0501HKG1?t=UO17991606001799168100000125TPEHKG_155a3e85f41f7241a62057e02f82c0b9_6112&search_date=26122026&expected_price_uuid=01a2b136-6329-8030-a108-37250f6d0186&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2466",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-05+return+2027-01-09+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1191,10 +1191,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8021.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0501HKG1?t=UO17991606001799168100000125TPEHKG_155a3e85f41f7241a62057e02f82c0b9_6112&search_date=26122026&expected_price_uuid=01a2b136-6329-8030-a108-37250f6d0186&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2466",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-05+return+2027-01-10+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1226,10 +1226,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7898.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992572001799264700000125TPEHKG_1020d08b880e2424cdd91ef70ecdbb85_6075&search_date=26122026&expected_price_uuid=01a2b2f9-023d-8030-6729-0e865839698d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2451",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-06+return+2027-01-07+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1294,10 +1294,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7859.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992572001799264700000125TPEHKG_1020d08b880e2424cdd91ef70ecdbb85_6075&search_date=26122026&expected_price_uuid=01a2b2f9-023d-8030-6729-0e865839698d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2451",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-06+return+2027-01-09+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1329,10 +1329,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8006.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992572001799264700000125TPEHKG_1020d08b880e2424cdd91ef70ecdbb85_6075&search_date=26122026&expected_price_uuid=01a2b2f9-023d-8030-6729-0e865839698d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2451",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-06+return+2027-01-10+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1364,10 +1364,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7847.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992572001799264700000125TPEHKG_1020d08b880e2424cdd91ef70ecdbb85_6075&search_date=26122026&expected_price_uuid=01a2b2f9-023d-8030-6729-0e865839698d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2451",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-06+return+2027-01-11+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1564,10 +1564,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7964.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0801HKG1?t=UO17994198001799427300000125TPEHKG_a1b45f6b0a840b56f18f7648b54bf9e3_6337&search_date=26122026&expected_price_uuid=01a2b0d4-0fe6-8031-2224-442d4b42edbc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2556",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-08+return+2027-01-09+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1599,10 +1599,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8111.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0801HKG1?t=UO17994198001799427300000125TPEHKG_a1b45f6b0a840b56f18f7648b54bf9e3_6337&search_date=26122026&expected_price_uuid=01a2b0d4-0fe6-8031-2224-442d4b42edbc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2556",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-08+return+2027-01-10+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -1634,10 +1634,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7786.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0801HKG11011?t=UO17994198001799427300000125TPEHKG17996796001799685900000105HKGTPE_2f6a0fc419fc4b88a9cdb598a8e046fc_12464&search_date=23122026&expected_price_uuid=01a2a23c-0802-8040-68f6-c0fb92c7f3d1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U0XZSuocYMwmdS5g6_gyJw&expected_price_source=share&expected_price_currency=twd&expected_price=4986",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-08+return+2027-01-11+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2131,10 +2131,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7749.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1101HKG1?t=UO17996790001799686500000125TPEHKG_88380d8bca304f346abfebd80faf86c0_6008&search_date=26122026&expected_price_uuid=01a2b2c4-2fc0-8031-60d3-b96a1592dab6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2424",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-11+return+2027-01-14+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2166,10 +2166,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7916.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1101HKG1?t=UO17996790001799686500000125TPEHKG_88380d8bca304f346abfebd80faf86c0_6008&search_date=26122026&expected_price_uuid=01a2b2c4-2fc0-8031-60d3-b96a1592dab6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2424",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-11+return+2027-01-15+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2267,10 +2267,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7418.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1201HKG1?t=UO17997621001799769600000125TPEHKG_25546f396654ea4a92df1133525018cd_5187&search_date=27122026&expected_price_uuid=01a2b741-a8ac-8030-2e37-7cc44014d9c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2093",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-12+return+2027-01-14+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2302,10 +2302,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7585.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1201HKG1?t=UO17997621001799769600000125TPEHKG_25546f396654ea4a92df1133525018cd_5187&search_date=27122026&expected_price_uuid=01a2b741-a8ac-8030-2e37-7cc44014d9c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2093",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-12+return+2027-01-15+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2403,10 +2403,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7446.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1301HKG1?t=UO17998485001799856000000125TPEHKG_ead4af1a6861ced8dbb3b2400359ac45_5258&search_date=27122026&expected_price_uuid=01a2b4e0-d6c9-8031-2f62-bfded395de5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2121",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-13+return+2027-01-14+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2438,10 +2438,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7613.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1301HKG1?t=UO17998485001799856000000125TPEHKG_ead4af1a6861ced8dbb3b2400359ac45_5258&search_date=27122026&expected_price_uuid=01a2b4e0-d6c9-8031-2f62-bfded395de5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2121",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-13+return+2027-01-15+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2539,10 +2539,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7412.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1301HKG1?t=UO17998485001799856000000125TPEHKG_ead4af1a6861ced8dbb3b2400359ac45_5258&search_date=27122026&expected_price_uuid=01a2b4e0-d6c9-8031-2f62-bfded395de5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2121",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-13+return+2027-01-18+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -2640,10 +2640,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7298.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1401HKG17011?t=UO17999349001799942400000125TPEHKG18001878001800194100000105HKGTPE_bd2b7a2187c29c94d5029aa1b1836276_11244&search_date=23122026&expected_price_uuid=01a2a135-a051-8040-a7c2-a227ac03bbf5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ISJE-fJ28TEM18QniD8EhA&expected_price_source=share&expected_price_currency=twd&expected_price=4498",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-14+return+2027-01-17+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -3236,10 +3236,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7452.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1801HKG1?t=UO18002805001800288000000125TPEHKG_3fddd040cc12145f76ff625f4c41c8c4_5079&search_date=26122026&expected_price_uuid=01a2b3a7-39a8-8030-e429-e4849fc895be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2049",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-18+return+2027-01-19+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -3271,10 +3271,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7449.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1801HKG1?t=UO18002805001800288000000125TPEHKG_3fddd040cc12145f76ff625f4c41c8c4_5079&search_date=26122026&expected_price_uuid=01a2b3a7-39a8-8030-e429-e4849fc895be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2049",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-18+return+2027-01-20+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -3339,10 +3339,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7547.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1801HKG1?t=UO18002805001800288000000125TPEHKG_3fddd040cc12145f76ff625f4c41c8c4_5079&search_date=26122026&expected_price_uuid=01a2b3a7-39a8-8030-e429-e4849fc895be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2049",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-18+return+2027-01-22+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -3506,10 +3506,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7377.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1901HKG23011?t=UO18003933001800401100000130TPEHKG18007164001800722700000105HKGTPE_01fda62c6f6037ae77afa4c0e8ce7333_11345&search_date=26122026&expected_price_uuid=01a2b2de-eecb-8030-29de-455b989423a4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k13UjTUsKMl0CuRyHmVJKg&expected_price_source=share&expected_price_currency=twd&expected_price=4577",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-19+return+2027-01-23+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -3607,10 +3607,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7629.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2001HKG1?t=UO18004797001800487500000130TPEHKG_451a40f6cc611d54b6d5cb9df35ef5e0_5282&search_date=26122026&expected_price_uuid=01a2b370-b46c-8030-29c9-49a4c2de7f07&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2131",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-20+return+2027-01-22+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -5028,10 +5028,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7182.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2801HKG1?t=UO18011709001801178700000130TPEHKG_3d388d6c369b6634832b68ecf2adf020_4472&search_date=24122026&expected_price_uuid=01a2a6b5-a9d8-8030-e3db-ae698e2910cb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1782",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-28+return+2027-02-02+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -5426,10 +5426,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7960.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3101HKG1?t=UO18014172001801424700000125TPEHKG_cf99561fa3c27c81b0ce81ffd59146da_6343&search_date=27122026&expected_price_uuid=01a2b804-7b7a-8031-6707-39f3e779990a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2560",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-01-31+return+2027-02-02+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -6451,10 +6451,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9796.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0602HKG09021?t=UO18019485001801956300000130TPEHKG18021750001802181300000105HKGTPE_7a6617d09be7d122aa0ac502a49e4195_17385&search_date=25122026&expected_price_uuid=01a2aac6-5ccc-8040-2169-558823c2a962&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_Wj_IdirILu0J7tEzyU1OQ&expected_price_source=share&expected_price_currency=twd&expected_price=6996",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-06+return+2027-02-09+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -6552,10 +6552,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9640.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-07+return+2027-02-08+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -6620,10 +6620,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10438.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-07+return+2027-02-10+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -6754,10 +6754,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10470.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-08+return+2027-02-10+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -6855,10 +6855,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8433.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-08+return+2027-02-13+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -7253,10 +7253,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8437.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1102HKG1?t=UO18023541001802361600000125TPEHKG_4a8cc94f7dfed39dde541ee617877e16_6144&search_date=25122026&expected_price_uuid=01a2af76-af9f-8030-6db7-79a6411c0886&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2478",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-11+return+2027-02-13+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -7354,10 +7354,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7888.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1102HKG1?t=UO18023541001802361600000125TPEHKG_4a8cc94f7dfed39dde541ee617877e16_6144&search_date=25122026&expected_price_uuid=01a2af76-af9f-8030-6db7-79a6411c0886&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2478",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-11+return+2027-02-16+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -7884,10 +7884,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7604.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1502HKG1?t=UO18026997001802707200000125TPEHKG_f0b8e56a71578abe5375078ad3d8e865_5441&search_date=25122026&expected_price_uuid=01a2af58-e130-8030-2c0d-1ecb15b717a9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2194",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-15+return+2027-02-16+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -7952,10 +7952,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7567.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1502HKG1?t=UO18026997001802707200000125TPEHKG_f0b8e56a71578abe5375078ad3d8e865_5441&search_date=25122026&expected_price_uuid=01a2af58-e130-8030-2c0d-1ecb15b717a9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2194",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-15+return+2027-02-18+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -8449,10 +8449,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7170.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1802HKG21021?t=UO18029622001802969700000125TPEHKG18032091001803215400000105HKGTPE_f0f58aa31f1ad18613af9fec8a177dfd_10948&search_date=23122026&expected_price_uuid=01a2a467-2f96-8040-ab84-082e3f16a78c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9OBfKCWc8EqEp8FEbrU5FA&expected_price_source=share&expected_price_currency=twd&expected_price=4370",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+HKG+2027-02-18+return+2027-02-21+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -13168,10 +13168,10 @@
       "airline_code": "JX",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8067.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1901MFM1?t=JX18003756001800382800000120TPEMFM_de8cb4a9da5a84d5110a04182c88f689_11923&search_date=21122026&expected_price_uuid=01a29b01-20ef-8030-2e5e-6bc4ca94d6fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=aC5EbH_-P3zy1HX__-XbYQ&expected_price_source=share&expected_price_currency=twd&expected_price=4767",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+MFM+2027-01-19+return+2027-01-20+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -13267,10 +13267,10 @@
       "airline_code": "JX",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8056.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1901MFM1?t=JX18003756001800382800000120TPEMFM_de8cb4a9da5a84d5110a04182c88f689_11923&search_date=21122026&expected_price_uuid=01a29b01-20ef-8030-2e5e-6bc4ca94d6fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=aC5EbH_-P3zy1HX__-XbYQ&expected_price_source=share&expected_price_currency=twd&expected_price=4767",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+MFM+2027-01-19+return+2027-01-23+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -13300,10 +13300,10 @@
       "airline_code": "JX",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8089.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1901MFM1?t=JX18003756001800382800000120TPEMFM_de8cb4a9da5a84d5110a04182c88f689_11923&search_date=21122026&expected_price_uuid=01a29b01-20ef-8030-2e5e-6bc4ca94d6fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=aC5EbH_-P3zy1HX__-XbYQ&expected_price_source=share&expected_price_currency=twd&expected_price=4767",
       "google_flights_url": "https://www.google.com/travel/flights?q=Round+trip+flights+TPE+to+MFM+2027-01-19+return+2027-01-24+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -20727,10 +20727,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7129.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0501HKG1?t=UO17991606001799168100000125TPEHKG_155a3e85f41f7241a62057e02f82c0b9_6112&search_date=26122026&expected_price_uuid=01a2b136-6329-8030-a108-37250f6d0186&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2466",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-05%2C+MFM+to+TPE+2027-01-10%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -20861,10 +20861,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7114.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0601HKG1?t=UO17992572001799264700000125TPEHKG_1020d08b880e2424cdd91ef70ecdbb85_6075&search_date=26122026&expected_price_uuid=01a2b2f9-023d-8030-6729-0e865839698d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2451",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-06%2C+MFM+to+TPE+2027-01-10%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -21127,10 +21127,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7219.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0801HKG1?t=UO17994198001799427300000125TPEHKG_a1b45f6b0a840b56f18f7648b54bf9e3_6337&search_date=26122026&expected_price_uuid=01a2b0d4-0fe6-8031-2224-442d4b42edbc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2556",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-08%2C+MFM+to+TPE+2027-01-10%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -21195,10 +21195,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7187.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0801HKG1?t=UO17994198001799427300000125TPEHKG_a1b45f6b0a840b56f18f7648b54bf9e3_6337&search_date=26122026&expected_price_uuid=01a2b0d4-0fe6-8031-2224-442d4b42edbc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2556",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-08%2C+MFM+to+TPE+2027-01-12%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -21593,10 +21593,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7055.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1101HKG1?t=UO17996790001799686500000125TPEHKG_88380d8bca304f346abfebd80faf86c0_6008&search_date=26122026&expected_price_uuid=01a2b2c4-2fc0-8031-60d3-b96a1592dab6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2424",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-11%2C+MFM+to+TPE+2027-01-12%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -21892,10 +21892,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7120.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1201HKG1?t=UO17997621001799769600000125TPEHKG_25546f396654ea4a92df1133525018cd_5187&search_date=27122026&expected_price_uuid=01a2b741-a8ac-8030-2e37-7cc44014d9c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2093",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-12%2C+MFM+to+TPE+2027-01-17%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -22026,10 +22026,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7148.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1301HKG1?t=UO17998485001799856000000125TPEHKG_ead4af1a6861ced8dbb3b2400359ac45_5258&search_date=27122026&expected_price_uuid=01a2b4e0-d6c9-8031-2f62-bfded395de5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2121",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-13%2C+MFM+to+TPE+2027-01-17%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -22061,10 +22061,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7700.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1301HKG1?t=UO17998485001799856000000125TPEHKG_ead4af1a6861ced8dbb3b2400359ac45_5258&search_date=27122026&expected_price_uuid=01a2b4e0-d6c9-8031-2f62-bfded395de5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2121",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-13%2C+MFM+to+TPE+2027-01-18%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -22756,10 +22756,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6750.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1801HKG1?t=UO18002805001800288000000125TPEHKG_3fddd040cc12145f76ff625f4c41c8c4_5079&search_date=26122026&expected_price_uuid=01a2b3a7-39a8-8030-e429-e4849fc895be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2049",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-18%2C+MFM+to+TPE+2027-01-19%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -22791,10 +22791,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6749.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1801HKG1?t=UO18002805001800288000000125TPEHKG_3fddd040cc12145f76ff625f4c41c8c4_5079&search_date=26122026&expected_price_uuid=01a2b3a7-39a8-8030-e429-e4849fc895be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2049",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-18%2C+MFM+to+TPE+2027-01-20%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -22892,10 +22892,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6738.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1801HKG1?t=UO18002805001800288000000125TPEHKG_3fddd040cc12145f76ff625f4c41c8c4_5079&search_date=26122026&expected_price_uuid=01a2b3a7-39a8-8030-e429-e4849fc895be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2049",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-18%2C+MFM+to+TPE+2027-01-23%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -23158,10 +23158,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6820.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2001HKG1?t=UO18004797001800487500000130TPEHKG_451a40f6cc611d54b6d5cb9df35ef5e0_5282&search_date=26122026&expected_price_uuid=01a2b370-b46c-8030-29c9-49a4c2de7f07&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2131",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-20%2C+MFM+to+TPE+2027-01-23%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -23193,10 +23193,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6853.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2001HKG1?t=UO18004797001800487500000130TPEHKG_451a40f6cc611d54b6d5cb9df35ef5e0_5282&search_date=26122026&expected_price_uuid=01a2b370-b46c-8030-29c9-49a4c2de7f07&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=2131",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-20%2C+MFM+to+TPE+2027-01-24%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -23426,10 +23426,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6926.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2201HKG1?t=UO18006261001800633600000125TPEHKG_622f73dc77305da1f97627be9098b062_5593&search_date=23122026&expected_price_uuid=01a2a07d-826f-8030-ace0-ce53f0e29497&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2237",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-22%2C+MFM+to+TPE+2027-01-23%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -23461,10 +23461,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6959.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2201HKG1?t=UO18006261001800633600000125TPEHKG_622f73dc77305da1f97627be9098b062_5593&search_date=23122026&expected_price_uuid=01a2a07d-826f-8030-ace0-ce53f0e29497&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2237",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-22%2C+MFM+to+TPE+2027-01-24%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -24552,10 +24552,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 6483.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE2801HKG1?t=UO18011709001801178700000130TPEHKG_3d388d6c369b6634832b68ecf2adf020_4472&search_date=24122026&expected_price_uuid=01a2a6b5-a9d8-8030-e3db-ae698e2910cb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k74bpslaavPO54RBK1UBOw&expected_price_source=share&expected_price_currency=twd&expected_price=1782",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-28%2C+MFM+to+TPE+2027-02-02%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -24950,10 +24950,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7261.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE3101HKG1?t=UO18014172001801424700000125TPEHKG_cf99561fa3c27c81b0ce81ffd59146da_6343&search_date=27122026&expected_price_uuid=01a2b804-7b7a-8031-6707-39f3e779990a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EppBax3SyixbHuAoFsftLw&expected_price_source=share&expected_price_currency=twd&expected_price=2560",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-01-31%2C+MFM+to+TPE+2027-02-02%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26074,10 +26074,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 9633.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-07%2C+MFM+to+TPE+2027-02-08%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26109,10 +26109,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 14856.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-07%2C+MFM+to+TPE+2027-02-09%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26144,10 +26144,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 13402.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-07%2C+MFM+to+TPE+2027-02-10%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26179,10 +26179,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10632.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-07%2C+MFM+to+TPE+2027-02-11%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26214,10 +26214,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8337.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0702HKG1?t=UO18020118001802019300000125TPEHKG_b9dd969d5849badcc168e923d8680b56_6069&search_date=25122026&expected_price_uuid=01a2aae3-89d3-8040-2bfa-1fba04bb2211&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2442",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-07%2C+MFM+to+TPE+2027-02-12%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26249,10 +26249,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 14888.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-08%2C+MFM+to+TPE+2027-02-09%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26284,10 +26284,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 13434.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-08%2C+MFM+to+TPE+2027-02-10%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26319,10 +26319,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 10664.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-08%2C+MFM+to+TPE+2027-02-11%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26354,10 +26354,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8369.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-08%2C+MFM+to+TPE+2027-02-12%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26389,10 +26389,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7506.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE0802HKG1?t=UO18020982001802105700000125TPEHKG_25f35e91c75799223c167b921b3555c1_6149&search_date=25122026&expected_price_uuid=01a2ad6e-53f0-8030-a715-8c57d76dc406&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CUHECzBqkdvAhq_gf_qPTg&expected_price_source=share&expected_price_currency=twd&expected_price=2474",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-08%2C+MFM+to+TPE+2027-02-13%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26754,10 +26754,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8373.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1102HKG1?t=UO18023541001802361600000125TPEHKG_4a8cc94f7dfed39dde541ee617877e16_6144&search_date=25122026&expected_price_uuid=01a2af76-af9f-8030-6db7-79a6411c0886&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2478",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-11%2C+MFM+to+TPE+2027-02-12%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26789,10 +26789,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7510.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1102HKG1?t=UO18023541001802361600000125TPEHKG_4a8cc94f7dfed39dde541ee617877e16_6144&search_date=25122026&expected_price_uuid=01a2af76-af9f-8030-6db7-79a6411c0886&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2478",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-11%2C+MFM+to+TPE+2027-02-13%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -26824,10 +26824,10 @@
         "手提＋隨身物品合計 7kg，腰包也算一件"
       ],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 7774.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1102HKG1?t=UO18023541001802361600000125TPEHKG_4a8cc94f7dfed39dde541ee617877e16_6144&search_date=25122026&expected_price_uuid=01a2af76-af9f-8030-6db7-79a6411c0886&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nzycoywq8rPAODv9uURKvQ&expected_price_source=share&expected_price_currency=twd&expected_price=2478",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+HKG+2027-02-11%2C+MFM+to+TPE+2027-02-14%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -32698,10 +32698,10 @@
       "airline_code": "JX",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8767.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1901MFM1?t=JX18003756001800382800000120TPEMFM_de8cb4a9da5a84d5110a04182c88f689_11923&search_date=21122026&expected_price_uuid=01a29b01-20ef-8030-2e5e-6bc4ca94d6fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=aC5EbH_-P3zy1HX__-XbYQ&expected_price_source=share&expected_price_currency=twd&expected_price=4767",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+MFM+2027-01-19%2C+HKG+to+TPE+2027-01-20%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
@@ -32764,10 +32764,10 @@
       "airline_code": "JX",
       "notes": [],
       "verified": false,
-      "checked_at": "2026-12-28T06:51:13+08:00",
+      "checked_at": "2026-12-28T06:55:28+08:00",
       "price_level": null,
       "tp_price": 8865.0,
-      "tp_at": "2026-12-28T06:51:13+08:00",
+      "tp_at": "2026-12-28T06:55:28+08:00",
       "url": "https://www.aviasales.com/search/TPE1901MFM1?t=JX18003756001800382800000120TPEMFM_de8cb4a9da5a84d5110a04182c88f689_11923&search_date=21122026&expected_price_uuid=01a29b01-20ef-8030-2e5e-6bc4ca94d6fe&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=aC5EbH_-P3zy1HX__-XbYQ&expected_price_source=share&expected_price_currency=twd&expected_price=4767",
       "google_flights_url": "https://www.google.com/travel/flights?q=Multi-city+flights+TPE+to+MFM+2027-01-19%2C+HKG+to+TPE+2027-01-22%2C+nonstop+1+adult&curr=TWD&hl=zh-TW"
     },
